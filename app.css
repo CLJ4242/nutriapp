@@ -143,7 +143,7 @@ button.de {
   border-radius: 6px;
   margin: 2px 0 8px;
 }
-.dehors {
+.dehors, .info {
   grid-column: 1 / -1;
   color: #1565c0;
   background: #e3f2fd;
@@ -152,6 +152,9 @@ button.de {
   border-radius: 6px;
   margin: 2px 0 8px;
 }
+.msgs li.info { background: #e3f2fd; color: #1565c0; }
+.rangee-ing { margin-bottom: 8px; }
+.adaptable-case { display: block; font-size: 0.78rem; color: var(--gris); margin-top: 2px; }
 
 .tbl { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
 .tbl th, .tbl td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--bord); }

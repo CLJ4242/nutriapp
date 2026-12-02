@@ -22,21 +22,62 @@ export function alimentsExclus(recette, personne) {
     .filter(id => personne.exclus.includes(id));
 }
 
-// Une recette est-elle conforme (exclusions + régime) pour TOUS les profils ?
-function conformeTousProfils(recette, foyer, ctxBase) {
-  const repas = { typeRepas: recette.typeRepas, recette, exception: false };
-  const ctx = { ...ctxBase, repasDuJour: {} };
+// Nombre de problèmes (violations de régime + aliments exclus) pour un profil,
+// sur un ensemble d'ingrédients donné, pour un type de repas (créneau) donné.
+function nbProblemes(recette, ingredients, profil, alIdx, typeRepas) {
+  const r = { ...recette, ingredients };
+  const regime = getRegime(profil.regimeId);
+  const res = regime.valideRepas(
+    { typeRepas: typeRepas || recette.typeRepas, recette: r, exception: false },
+    profil, { alimentsById: alIdx, repasDuJour: {} }
+  );
+  return res.violations.length + alimentsExclus(r, profil).length;
+}
+
+// Version adaptée d'une recette pour un profil, au créneau `typeRepas` : on retire
+// les ingrédients « adaptable » qui causent un problème (ex. tortillas le soir).
+// Renvoie { ingredients, retires:[noms], conforme }.
+export function adapterPourProfil(recette, profil, alIdx, typeRepas) {
+  const t = typeRepas || recette.typeRepas;
+  let ingredients = recette.ingredients.slice();
+  const retires = [];
+  if (nbProblemes(recette, ingredients, profil, alIdx, t) === 0) {
+    return { ingredients, retires, conforme: true };
+  }
+  for (const ing of recette.ingredients.filter(i => i.adaptable)) {
+    if (nbProblemes(recette, ingredients, profil, alIdx, t) === 0) break;
+    const sans = ingredients.filter(x => x !== ing);
+    if (nbProblemes(recette, sans, profil, alIdx, t) < nbProblemes(recette, ingredients, profil, alIdx, t)) {
+      ingredients = sans;
+      const al = alIdx[ing.alimentId];
+      retires.push(al ? al.nom : ing.alimentId);
+    }
+  }
+  return { ingredients, retires, conforme: nbProblemes(recette, ingredients, profil, alIdx, t) === 0 };
+}
+
+// Recette servable au foyer (au créneau donné) : chaque profil a une version
+// adaptée conforme.
+function servableAuFoyer(recette, foyer, alIdx, typeRepas) {
   for (const personne of foyer.personnes) {
-    if (alimentsExclus(recette, personne).length > 0) return false;
-    const regime = getRegime(personne.regimeId);
-    if (regime.valideRepas(repas, personne, ctx).violations.length > 0) return false;
+    if (!adapterPourProfil(recette, personne, alIdx, typeRepas).conforme) return false;
   }
   return true;
 }
 
-// Conformité d'une recette vis-à-vis du foyer courant (pour filtrer l'UI).
-export function recetteConforme(recette) {
-  return conformeTousProfils(recette, getFoyer(), { alimentsById: alimentsById() });
+// Adaptations par profil (pour affichage) : [{nom, retires:[...]}] non vides.
+export function adaptationsFoyer(recette, foyer, alIdx, typeRepas) {
+  const out = [];
+  for (const personne of foyer.personnes) {
+    const a = adapterPourProfil(recette, personne, alIdx, typeRepas);
+    if (a.retires.length) out.push({ nom: personne.nom, retires: a.retires });
+  }
+  return out;
+}
+
+// Conformité (adaptable) d'une recette vis-à-vis du foyer courant, au créneau donné.
+export function recetteConforme(recette, typeRepas) {
+  return servableAuFoyer(recette, getFoyer(), alimentsById(), typeRepas);
 }
 
 // Valide tout le plan pour tous les profils du foyer.
@@ -81,15 +122,24 @@ export function validerPlan(options = {}) {
       for (const t of TYPES_REPAS) {
         const repas = repasDuJour[t];
         if (!repas.recette) continue;
-        // Exclusions personnelles (indépendantes du régime).
-        for (const id of alimentsExclus(repas.recette, personne)) {
+        // Version adaptée au profil (retire les ingrédients adaptables fautifs).
+        const adapt = adapterPourProfil(repas.recette, personne, ctxBase.alimentsById, t);
+        if (adapt.retires.length) {
+          messages.push({
+            niveau: "info",
+            texte: `[${personne.nom}] ${repas.recette.nom} — version adaptée : sans ${adapt.retires.join(", ")}`
+          });
+        }
+        const repasAdapt = { ...repas, recette: { ...repas.recette, ingredients: adapt.ingredients } };
+        // Exclusions personnelles restantes (non adaptables).
+        for (const id of alimentsExclus(repasAdapt.recette, personne)) {
           const al = ctxBase.alimentsById[id];
           messages.push({
             niveau: "violation",
             texte: `[${personne.nom}] ${repas.recette.nom} — ${al ? al.nom : id} est exclu`
           });
         }
-        const res = regime.valideRepas(repas, personne, ctx);
+        const res = regime.valideRepas(repasAdapt, personne, ctx);
         for (const v of res.violations) {
           messages.push({
             niveau: "violation",
@@ -146,7 +196,7 @@ export function candidats(typeRepas, mois) {
   for (const r of getRecettes()) {
     const types = r.typesRepas || [r.typeRepas];
     if (!types.includes(typeRepas)) continue;
-    if (!conformeTousProfils(r, foyer, ctxBase)) continue;
+    if (!servableAuFoyer(r, foyer, alIdx, typeRepas)) continue;
     (analyseRecette(r, alIdx, mois).ok ? enSaison : horsSaison).push(r);
   }
   return { enSaison, horsSaison };
@@ -271,7 +321,7 @@ export function assainir(plan, mois) {
       const case_ = plan.semaine[jour][t];
       if (case_.dehors || !case_.recetteId) continue;
       const r = recById[case_.recetteId];
-      if (!r || !conformeTousProfils(r, foyer, ctxBase)) {
+      if (!r || !servableAuFoyer(r, foyer, ctxBase.alimentsById, t)) {
         const nouvel = proposerRepas(t, m, utilisees[t]);
         case_.recetteId = nouvel;
         if (nouvel) utilisees[t].add(nouvel);

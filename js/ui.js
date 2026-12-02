@@ -9,7 +9,7 @@ import {
   getSauvegardes, sauvegarderSemaine, chargerSauvegarde, supprimerSauvegarde
 } from "./store.js";
 import { listeRegimes } from "./regimes/index.js";
-import { validerPlan, proposer, proposerRepas, planVide, normaliserVariete, assainir, recetteConforme, NB_CRENEAUX } from "./planner.js";
+import { validerPlan, proposer, proposerRepas, planVide, normaliserVariete, assainir, recetteConforme, NB_CRENEAUX, adaptationsFoyer } from "./planner.js";
 import { genererCourses } from "./courses.js";
 import { parserIngredients } from "./parse.js";
 import { MOIS, moisCourant, nomMois, statut, libelleSaison, analyseRecette } from "./saison.js";
@@ -259,7 +259,8 @@ function formulaireRecette(c, recetteExistante) {
       alimentId: ing.alimentId,
       nom: alIdx[ing.alimentId] ? alIdx[ing.alimentId].nom : ing.alimentId,
       qte: Math.round(ing.qteParPersonne * etat.nbPersonnes * 100) / 100,
-      unite: ing.unite
+      unite: ing.unite,
+      adaptable: !!ing.adaptable
     }));
   }
 
@@ -330,7 +331,14 @@ function formulaireRecette(c, recetteExistante) {
         onclick: () => { etat.lignes.splice(i, 1); dessinerLignes(); }
       });
 
-      zoneLignes.appendChild(el("div", { class: "ligne-ing" }, [sel, inQte, inUnite, btnX]));
+      const cbAdapt = el("input", { type: "checkbox" });
+      cbAdapt.checked = !!ligne.adaptable;
+      cbAdapt.addEventListener("change", () => ligne.adaptable = cbAdapt.checked);
+
+      zoneLignes.appendChild(el("div", { class: "rangee-ing" }, [
+        el("div", { class: "ligne-ing" }, [sel, inQte, inUnite, btnX]),
+        el("label", { class: "case adaptable-case" }, [cbAdapt, " adaptable (retirable pour un régime, ex. tortillas le soir)"])
+      ]));
     });
   }
   dessinerLignes();
@@ -398,7 +406,8 @@ function formulaireRecette(c, recetteExistante) {
       ingredients: lignesValides.map(l => ({
         alimentId: l.alimentId,
         qteParPersonne: Math.round((l.qte / n) * 100) / 100,
-        unite: l.unite || "g"
+        unite: l.unite || "g",
+        ...(l.adaptable ? { adaptable: true } : {})
       }))
     };
     if (edition) modifierRecette(recette); else ajouterRecette(recette);
@@ -578,7 +587,7 @@ function rendrePlan(c) {
       sel.appendChild(el("option", { value: "__dehors__", text: "🍽️ Au restaurant / dehors" }));
       // On ne liste que les recettes conformes (régime + aliments exclus),
       // en gardant la recette déjà choisie même si elle ne l'est pas.
-      for (const r of recettes.filter(r => (r.typesRepas || [r.typeRepas]).includes(t) && (recetteConforme(r) || r.id === case_.recetteId))) {
+      for (const r of recettes.filter(r => (r.typesRepas || [r.typeRepas]).includes(t) && (recetteConforme(r, t) || r.id === case_.recetteId))) {
         const o = el("option", { value: r.id, text: r.nom });
         if (!case_.dehors && r.id === case_.recetteId) o.selected = true;
         sel.appendChild(o);
@@ -619,6 +628,10 @@ function rendrePlan(c) {
           if (!a.ok) {
             const quoi = [...a.horsSaison.map(n => n + " (hors saison)"), ...a.importes.map(n => n + " (importé)")];
             bloc.appendChild(el("div", { class: "hors-saison", text: "⚠ " + quoi.join(", ") }));
+          }
+          // Variantes par profil (ex. « sans tortillas » pour un régime).
+          for (const adapt of adaptationsFoyer(recette, getFoyer(), alIdx, t)) {
+            bloc.appendChild(el("div", { class: "info", text: `👤 ${adapt.nom} : sans ${adapt.retires.join(", ")}` }));
           }
         }
       }

@@ -678,5 +678,21 @@
       { "alimentId": "brocoli", "qteParPersonne": 150, "unite": "g" },
       { "alimentId": "fromage-blanc", "qteParPersonne": 60, "unite": "g" }
     ]
+  },
+  {
+    "id": "fajitas-poulet",
+    "nom": "Fajitas de poulet (tortillas en option)",
+    "typeRepas": "dejeuner",
+    "typesRepas": ["dejeuner", "diner"],
+    "ingredients": [
+      { "alimentId": "poulet", "qteParPersonne": 130, "unite": "g" },
+      { "alimentId": "poivron", "qteParPersonne": 120, "unite": "g" },
+      { "alimentId": "oignon", "qteParPersonne": 40, "unite": "g" },
+      { "alimentId": "tomates", "qteParPersonne": 80, "unite": "g" },
+      { "alimentId": "avocat", "qteParPersonne": 40, "unite": "g" },
+      { "alimentId": "cumin", "qteParPersonne": 1, "unite": "c. à café" },
+      { "alimentId": "paprika", "qteParPersonne": 1, "unite": "c. à café" },
+      { "alimentId": "wraps", "qteParPersonne": 2, "unite": "pièce", "adaptable": true }
+    ]
   }
 ]
