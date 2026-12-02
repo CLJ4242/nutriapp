@@ -5,7 +5,8 @@ import {
   getPlan, setPlan, getCourses, setCourses,
   alimentsById, recettesById, uid,
   ajouterRecette, modifierRecette, supprimerRecette, ajouterAliment,
-  getMasquerExemples, setMasquerExemples, setTypesRepas
+  getMasquerExemples, setMasquerExemples, setTypesRepas,
+  getSauvegardes, sauvegarderSemaine, chargerSauvegarde, supprimerSauvegarde
 } from "./store.js";
 import { listeRegimes } from "./regimes/index.js";
 import { validerPlan, proposer, proposerRepas, planVide, normaliserVariete, assainir, recetteConforme, NB_CRENEAUX } from "./planner.js";
@@ -694,13 +695,65 @@ function arrondi(x) {
   return Math.round(x * 10) / 10;
 }
 
+// ---------- Vue Sauvegardes ----------
+function rendreSauvegardes(c) {
+  vider(c);
+  c.appendChild(el("h2", { text: "Mes semaines" }));
+  c.appendChild(el("p", { class: "muted", text: "Enregistre le menu + la liste de courses d'une semaine pour la retrouver plus tard." }));
+
+  // Enregistrement de la semaine actuelle.
+  const maintenant = new Date();
+  const dateLisible = maintenant.toLocaleDateString("fr-CH", { day: "2-digit", month: "2-digit", year: "numeric" });
+  const bloc = el("div", { class: "carte" });
+  const inNom = el("input", { type: "text", value: `Semaine du ${dateLisible}`, placeholder: "Nom de la semaine" });
+  bloc.appendChild(el("label", { class: "champ" }, ["Nom", inNom]));
+  bloc.appendChild(el("button", {
+    class: "primaire", text: "💾 Enregistrer la semaine actuelle",
+    onclick: () => {
+      sauvegarderSemaine(inNom.value.trim() || `Semaine du ${dateLisible}`, maintenant.toISOString());
+      rendreSauvegardes(c);
+    }
+  }));
+  c.appendChild(bloc);
+
+  // Liste des sauvegardes.
+  const liste = getSauvegardes();
+  if (!liste.length) {
+    c.appendChild(el("p", { class: "muted", text: "Aucune semaine enregistrée pour l'instant." }));
+    return;
+  }
+  for (const s of liste) {
+    const date = s.date ? new Date(s.date).toLocaleDateString("fr-CH", { day: "2-digit", month: "2-digit", year: "numeric" }) : "";
+    const carte = el("div", { class: "carte" }, [
+      el("div", { class: "ligne" }, [el("strong", { text: s.nom }), date ? el("span", { class: "muted", text: date }) : null]),
+      el("div", { class: "ligne" }, [
+        el("button", {
+          class: "primaire", text: "Charger",
+          onclick: () => {
+            if (!confirm(`Charger « ${s.nom} » ? Cela remplace le plan et la liste de courses actuels.`)) return;
+            chargerSauvegarde(s.id);
+            const btn = document.querySelector('nav button[data-vue="plan"]');
+            if (btn) btn.click(); else rendrePlan(c);
+          }
+        }),
+        el("button", {
+          class: "danger", text: "Supprimer",
+          onclick: () => { if (confirm(`Supprimer « ${s.nom} » ?`)) { supprimerSauvegarde(s.id); rendreSauvegardes(c); } }
+        })
+      ])
+    ]);
+    c.appendChild(carte);
+  }
+}
+
 // ---------- Routeur ----------
 const VUES = {
   foyer: rendreFoyer,
   aliments: rendreAliments,
   recettes: rendreRecettes,
   plan: rendrePlan,
-  courses: rendreCourses
+  courses: rendreCourses,
+  sauvegardes: rendreSauvegardes
 };
 
 export function afficher(vue, container) {

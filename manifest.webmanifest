@@ -1,6 +1,6 @@
 {
-  "name": "MIAM",
-  "short_name": "MIAM",
+  "name": "Nutriapp",
+  "short_name": "Nutriapp",
   "lang": "fr",
   "description": "Planification des repas du foyer, hors ligne et sans compte.",
   "start_url": ".",

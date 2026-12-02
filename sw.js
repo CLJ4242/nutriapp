@@ -1,5 +1,5 @@
 // Service worker : cache de l'app shell + données, stratégie cache-first.
-const CACHE = "nutriapp-v10";
+const CACHE = "nutriapp-v11";
 const ASSETS = [
   ".",
   "index.html",

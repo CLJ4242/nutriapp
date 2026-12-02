@@ -7,7 +7,8 @@ const ONGLETS = [
   ["aliments", "Aliments"],
   ["recettes", "Recettes"],
   ["plan", "Plan"],
-  ["courses", "Courses"]
+  ["courses", "Courses"],
+  ["sauvegardes", "Mes semaines"]
 ];
 
 async function demarrer() {

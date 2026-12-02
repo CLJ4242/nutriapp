@@ -11,6 +11,7 @@ const K = {
   foyer: PREFIX + "foyer",
   plan: PREFIX + "plan",
   courses: PREFIX + "courses",
+  sauvegardes: PREFIX + "sauvegardes",      // semaines sauvegardées (menu + courses)
   seedVersion: PREFIX + "seedVersion"
 };
 
@@ -106,6 +107,9 @@ export async function init() {
   if (!localStorage.getItem(K.typeOverride)) {
     ecrire(K.typeOverride, {});
   }
+  if (!localStorage.getItem(K.sauvegardes)) {
+    ecrire(K.sauvegardes, []);
+  }
 }
 
 // Getters fusionnés : seed + ajouts utilisateur (tagués source:"user").
@@ -149,6 +153,40 @@ export const setCourses = c => ecrire(K.courses, c);
 // Préférence d'affichage des recettes d'exemple.
 export const getMasquerExemples = () => lire(K.masquerExemples, false);
 export const setMasquerExemples = v => ecrire(K.masquerExemples, !!v);
+
+// --- Sauvegardes de semaines (menu + liste de courses) ---
+
+const copie = x => JSON.parse(JSON.stringify(x));
+
+export const getSauvegardes = () => lire(K.sauvegardes, []);
+
+// Enregistre le plan et les courses actuels sous un nom ; renvoie l'id.
+export function sauvegarderSemaine(nom, dateISO) {
+  const liste = getSauvegardes();
+  const id = uid("sv");
+  liste.unshift({
+    id,
+    nom: nom || "Semaine",
+    date: dateISO || "",
+    plan: copie(getPlan()),
+    courses: copie(getCourses())
+  });
+  ecrire(K.sauvegardes, liste);
+  return id;
+}
+
+// Recharge une sauvegarde dans le plan + les courses courants.
+export function chargerSauvegarde(id) {
+  const s = getSauvegardes().find(x => x.id === id);
+  if (!s) return false;
+  ecrire(K.plan, copie(s.plan));
+  ecrire(K.courses, copie(s.courses || { coches: {} }));
+  return true;
+}
+
+export function supprimerSauvegarde(id) {
+  ecrire(K.sauvegardes, getSauvegardes().filter(x => x.id !== id));
+}
 
 // --- CRUD utilisateur (n'écrit QUE dans les tableaux user) ---
 
