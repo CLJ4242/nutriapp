@@ -22,29 +22,31 @@ export function genererCourses() {
   const recIdx = recettesById();
   const personnes = foyer.personnes;
 
-  // Agrégation par (aliment, unité), en comptant pour chaque ingrédient le
-  // nombre de personnes qui le mangent vraiment (un ingrédient adaptable retiré
-  // pour un profil n'est pas compté/acheté pour lui).
+  // On additionne, pour chaque repas, les ingrédients RÉELLEMENT mangés par
+  // chaque personne (version adaptée au créneau : retraits et substitutions pris
+  // en compte). Foyer vide : on compte une part de la recette complète.
+  const ajouter = (ing) => {
+    const al = alIdx[ing.alimentId];
+    if (!al) return;
+    const cle = ing.alimentId + "|" + ing.unite;
+    if (!agg[cle]) {
+      agg[cle] = { cle, alimentId: al.id, nom: al.nom, rayon: al.rayon, qte: 0, unite: ing.unite };
+    }
+    agg[cle].qte += ing.qteParPersonne;
+  };
+
   const agg = {};
   for (const jour of JOURS) {
     for (const t of TYPES_REPAS) {
       const case_ = plan.semaine[jour][t];
       const recette = case_ && case_.recetteId ? recIdx[case_.recetteId] : null;
       if (!recette) continue;
-      // Ensembles d'ingrédients mangés par chaque profil (adaptés au créneau).
-      const setsMangeurs = personnes.length
-        ? personnes.map(p => new Set(adapterPourProfil(recette, p, alIdx, t).ingredients))
-        : null;
-      for (const ing of recette.ingredients) {
-        const al = alIdx[ing.alimentId];
-        if (!al) continue;
-        const mangeurs = setsMangeurs ? setsMangeurs.filter(s => s.has(ing)).length : 1;
-        if (mangeurs === 0) continue; // personne ne le mange (retiré pour tous)
-        const cle = ing.alimentId + "|" + ing.unite;
-        if (!agg[cle]) {
-          agg[cle] = { cle, alimentId: al.id, nom: al.nom, rayon: al.rayon, qte: 0, unite: ing.unite };
+      if (!personnes.length) {
+        for (const ing of recette.ingredients) ajouter(ing);
+      } else {
+        for (const p of personnes) {
+          for (const ing of adapterPourProfil(recette, p, alIdx, t).ingredients) ajouter(ing);
         }
-        agg[cle].qte += ing.qteParPersonne * mangeurs;
       }
     }
   }

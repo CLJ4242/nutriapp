@@ -4,10 +4,26 @@
     "nom": "Bol skyr, son d'avoine & fruits rouges",
     "typeRepas": "petit-dejeuner",
     "ingredients": [
-      { "alimentId": "skyr", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "son-avoine", "qteParPersonne": 30, "unite": "g" },
-      { "alimentId": "graines-chia", "qteParPersonne": 10, "unite": "g" },
-      { "alimentId": "fruits-rouges", "qteParPersonne": 80, "unite": "g" }
+      {
+        "alimentId": "skyr",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "son-avoine",
+        "qteParPersonne": 30,
+        "unite": "g"
+      },
+      {
+        "alimentId": "graines-chia",
+        "qteParPersonne": 10,
+        "unite": "g"
+      },
+      {
+        "alimentId": "fruits-rouges",
+        "qteParPersonne": 80,
+        "unite": "g"
+      }
     ]
   },
   {
@@ -15,10 +31,26 @@
     "nom": "Bol fromage blanc, flocons & pomme",
     "typeRepas": "petit-dejeuner",
     "ingredients": [
-      { "alimentId": "fromage-blanc", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "flocons-avoine", "qteParPersonne": 30, "unite": "g" },
-      { "alimentId": "graines-lin", "qteParPersonne": 10, "unite": "g" },
-      { "alimentId": "pomme", "qteParPersonne": 1, "unite": "pièce" }
+      {
+        "alimentId": "fromage-blanc",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "flocons-avoine",
+        "qteParPersonne": 30,
+        "unite": "g"
+      },
+      {
+        "alimentId": "graines-lin",
+        "qteParPersonne": 10,
+        "unite": "g"
+      },
+      {
+        "alimentId": "pomme",
+        "qteParPersonne": 1,
+        "unite": "pièce"
+      }
     ]
   },
   {
@@ -26,10 +58,26 @@
     "nom": "Bol skyr, flocons & myrtilles",
     "typeRepas": "petit-dejeuner",
     "ingredients": [
-      { "alimentId": "skyr", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "flocons-avoine", "qteParPersonne": 30, "unite": "g" },
-      { "alimentId": "amandes", "qteParPersonne": 15, "unite": "g" },
-      { "alimentId": "myrtille", "qteParPersonne": 80, "unite": "g" }
+      {
+        "alimentId": "skyr",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "flocons-avoine",
+        "qteParPersonne": 30,
+        "unite": "g"
+      },
+      {
+        "alimentId": "amandes",
+        "qteParPersonne": 15,
+        "unite": "g"
+      },
+      {
+        "alimentId": "myrtille",
+        "qteParPersonne": 80,
+        "unite": "g"
+      }
     ]
   },
   {
@@ -37,10 +85,26 @@
     "nom": "Yaourt grec, muesli & banane",
     "typeRepas": "petit-dejeuner",
     "ingredients": [
-      { "alimentId": "yaourt-grec", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "muesli", "qteParPersonne": 40, "unite": "g" },
-      { "alimentId": "noix", "qteParPersonne": 15, "unite": "g" },
-      { "alimentId": "banane", "qteParPersonne": 1, "unite": "pièce" }
+      {
+        "alimentId": "yaourt-grec",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "muesli",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "noix",
+        "qteParPersonne": 15,
+        "unite": "g"
+      },
+      {
+        "alimentId": "banane",
+        "qteParPersonne": 1,
+        "unite": "pièce"
+      }
     ]
   },
   {
@@ -48,10 +112,26 @@
     "nom": "Tartines seigle, fromage & avocat",
     "typeRepas": "petit-dejeuner",
     "ingredients": [
-      { "alimentId": "pain-seigle", "qteParPersonne": 60, "unite": "g" },
-      { "alimentId": "fromage", "qteParPersonne": 40, "unite": "g" },
-      { "alimentId": "avocat", "qteParPersonne": 50, "unite": "g" },
-      { "alimentId": "oeufs", "qteParPersonne": 2, "unite": "pièce" }
+      {
+        "alimentId": "pain-seigle",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "fromage",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "avocat",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 2,
+        "unite": "pièce"
+      }
     ]
   },
   {
@@ -59,10 +139,26 @@
     "nom": "Tartines complètes, chèvre & tomates",
     "typeRepas": "petit-dejeuner",
     "ingredients": [
-      { "alimentId": "pain-complet", "qteParPersonne": 60, "unite": "g" },
-      { "alimentId": "chevre", "qteParPersonne": 40, "unite": "g" },
-      { "alimentId": "tomates", "qteParPersonne": 80, "unite": "g" },
-      { "alimentId": "oeufs", "qteParPersonne": 2, "unite": "pièce" }
+      {
+        "alimentId": "pain-complet",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "chevre",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "tomates",
+        "qteParPersonne": 80,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 2,
+        "unite": "pièce"
+      }
     ]
   },
   {
@@ -70,141 +166,43 @@
     "nom": "Tartines seigle, fromage blanc & saumon fumé",
     "typeRepas": "petit-dejeuner",
     "ingredients": [
-      { "alimentId": "pain-seigle", "qteParPersonne": 60, "unite": "g" },
-      { "alimentId": "fromage-blanc", "qteParPersonne": 40, "unite": "g" },
-      { "alimentId": "saumon-fume", "qteParPersonne": 60, "unite": "g" },
-      { "alimentId": "avocat", "qteParPersonne": 50, "unite": "g" }
+      {
+        "alimentId": "pain-seigle",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "fromage-blanc",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "saumon-fume",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "avocat",
+        "qteParPersonne": 50,
+        "unite": "g"
+      }
     ]
   },
-
-  {
-    "id": "dej-poulet-legumes",
-    "nom": "Poulet, riz & légumes verts",
-    "typeRepas": "dejeuner",
-    "ingredients": [
-      { "alimentId": "poulet", "qteParPersonne": 130, "unite": "g" },
-      { "alimentId": "riz", "qteParPersonne": 60, "unite": "g" },
-      { "alimentId": "brocoli", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "courgette", "qteParPersonne": 100, "unite": "g" },
-      { "alimentId": "huile-olive", "qteParPersonne": 10, "unite": "ml" }
-    ]
-  },
-  {
-    "id": "dej-saumon-quinoa",
-    "nom": "Saumon, quinoa & épinards",
-    "typeRepas": "dejeuner",
-    "ingredients": [
-      { "alimentId": "saumon", "qteParPersonne": 130, "unite": "g" },
-      { "alimentId": "quinoa", "qteParPersonne": 60, "unite": "g" },
-      { "alimentId": "epinards", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "tomates", "qteParPersonne": 100, "unite": "g" }
-    ]
-  },
-  {
-    "id": "dej-boeuf-patates",
-    "nom": "Steak, pommes de terre & haricots verts",
-    "typeRepas": "dejeuner",
-    "ingredients": [
-      { "alimentId": "boeuf-steak", "qteParPersonne": 130, "unite": "g" },
-      { "alimentId": "pommes-terre", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "haricots-verts", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "salade", "qteParPersonne": 50, "unite": "g" }
-    ]
-  },
-  {
-    "id": "dej-dinde-boulgour",
-    "nom": "Dinde, boulgour & poêlée de légumes",
-    "typeRepas": "dejeuner",
-    "ingredients": [
-      { "alimentId": "dinde", "qteParPersonne": 130, "unite": "g" },
-      { "alimentId": "boulgour", "qteParPersonne": 60, "unite": "g" },
-      { "alimentId": "courgette", "qteParPersonne": 100, "unite": "g" },
-      { "alimentId": "poivron", "qteParPersonne": 100, "unite": "g" }
-    ]
-  },
-  {
-    "id": "dej-cabillaud-riz",
-    "nom": "Cabillaud, riz complet & brocoli",
-    "typeRepas": "dejeuner",
-    "ingredients": [
-      { "alimentId": "cabillaud", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "riz-complet", "qteParPersonne": 60, "unite": "g" },
-      { "alimentId": "brocoli", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "carottes", "qteParPersonne": 100, "unite": "g" }
-    ]
-  },
-  {
-    "id": "dej-poulet-patate-douce",
-    "nom": "Poulet rôti, patate douce & épinards",
-    "typeRepas": "dejeuner",
-    "ingredients": [
-      { "alimentId": "poulet-cuisse", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "patates-douces", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "epinards", "qteParPersonne": 150, "unite": "g" }
-    ]
-  },
-  {
-    "id": "dej-tofu-quinoa",
-    "nom": "Tofu grillé, quinoa & légumes",
-    "typeRepas": "dejeuner",
-    "ingredients": [
-      { "alimentId": "tofu", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "quinoa", "qteParPersonne": 60, "unite": "g" },
-      { "alimentId": "poivron", "qteParPersonne": 100, "unite": "g" },
-      { "alimentId": "courgette", "qteParPersonne": 100, "unite": "g" }
-    ]
-  },
-  {
-    "id": "dej-porc-polenta",
-    "nom": "Filet de porc, polenta & chou",
-    "typeRepas": "dejeuner",
-    "ingredients": [
-      { "alimentId": "porc-filet", "qteParPersonne": 130, "unite": "g" },
-      { "alimentId": "polenta", "qteParPersonne": 60, "unite": "g" },
-      { "alimentId": "chou", "qteParPersonne": 150, "unite": "g" }
-    ]
-  },
-  {
-    "id": "dej-saumon-pates",
-    "nom": "Saumon, pâtes complètes & épinards",
-    "typeRepas": "dejeuner",
-    "ingredients": [
-      { "alimentId": "saumon", "qteParPersonne": 130, "unite": "g" },
-      { "alimentId": "pates-completes", "qteParPersonne": 60, "unite": "g" },
-      { "alimentId": "epinards", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "tomates", "qteParPersonne": 100, "unite": "g" }
-    ]
-  },
-  {
-    "id": "dej-crevettes-riz",
-    "nom": "Crevettes sautées, riz basmati & légumes",
-    "typeRepas": "dejeuner",
-    "ingredients": [
-      { "alimentId": "crevettes", "qteParPersonne": 130, "unite": "g" },
-      { "alimentId": "riz-basmati", "qteParPersonne": 60, "unite": "g" },
-      { "alimentId": "brocoli", "qteParPersonne": 100, "unite": "g" },
-      { "alimentId": "poivron", "qteParPersonne": 100, "unite": "g" }
-    ]
-  },
-  {
-    "id": "dej-oeufs-lentilles",
-    "nom": "Œufs, lentilles & crudités",
-    "typeRepas": "dejeuner",
-    "ingredients": [
-      { "alimentId": "oeufs", "qteParPersonne": 2, "unite": "pièce" },
-      { "alimentId": "lentilles", "qteParPersonne": 60, "unite": "g" },
-      { "alimentId": "tomates", "qteParPersonne": 100, "unite": "g" },
-      { "alimentId": "concombre", "qteParPersonne": 100, "unite": "g" }
-    ]
-  },
-
   {
     "id": "col-skyr-amandes",
     "nom": "Skyr & amandes",
     "typeRepas": "collation",
     "ingredients": [
-      { "alimentId": "skyr", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "amandes", "qteParPersonne": 20, "unite": "g" }
+      {
+        "alimentId": "skyr",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "amandes",
+        "qteParPersonne": 20,
+        "unite": "g"
+      }
     ]
   },
   {
@@ -212,8 +210,16 @@
     "nom": "Fromage blanc & graines de chia",
     "typeRepas": "collation",
     "ingredients": [
-      { "alimentId": "fromage-blanc", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "graines-chia", "qteParPersonne": 10, "unite": "g" }
+      {
+        "alimentId": "fromage-blanc",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "graines-chia",
+        "qteParPersonne": 10,
+        "unite": "g"
+      }
     ]
   },
   {
@@ -221,8 +227,16 @@
     "nom": "Yaourt grec & noix",
     "typeRepas": "collation",
     "ingredients": [
-      { "alimentId": "yaourt-grec", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "noix", "qteParPersonne": 20, "unite": "g" }
+      {
+        "alimentId": "yaourt-grec",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "noix",
+        "qteParPersonne": 20,
+        "unite": "g"
+      }
     ]
   },
   {
@@ -230,8 +244,16 @@
     "nom": "Cottage cheese & amandes",
     "typeRepas": "collation",
     "ingredients": [
-      { "alimentId": "cottage-cheese", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "amandes", "qteParPersonne": 20, "unite": "g" }
+      {
+        "alimentId": "cottage-cheese",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "amandes",
+        "qteParPersonne": 20,
+        "unite": "g"
+      }
     ]
   },
   {
@@ -239,8 +261,16 @@
     "nom": "Petit-suisse & graines de lin",
     "typeRepas": "collation",
     "ingredients": [
-      { "alimentId": "petit-suisse", "qteParPersonne": 120, "unite": "g" },
-      { "alimentId": "graines-lin", "qteParPersonne": 10, "unite": "g" }
+      {
+        "alimentId": "petit-suisse",
+        "qteParPersonne": 120,
+        "unite": "g"
+      },
+      {
+        "alimentId": "graines-lin",
+        "qteParPersonne": 10,
+        "unite": "g"
+      }
     ]
   },
   {
@@ -248,123 +278,16 @@
     "nom": "Skyr & noisettes",
     "typeRepas": "collation",
     "ingredients": [
-      { "alimentId": "skyr", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "noisettes", "qteParPersonne": 20, "unite": "g" }
-    ]
-  },
-
-  {
-    "id": "din-cabillaud-legumes",
-    "nom": "Cabillaud & poêlée de légumes",
-    "typeRepas": "diner",
-    "ingredients": [
-      { "alimentId": "cabillaud", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "haricots-verts", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "champignons", "qteParPersonne": 100, "unite": "g" }
-    ]
-  },
-  {
-    "id": "din-omelette-salade",
-    "nom": "Omelette & salade",
-    "typeRepas": "diner",
-    "ingredients": [
-      { "alimentId": "oeufs", "qteParPersonne": 3, "unite": "pièce" },
-      { "alimentId": "salade", "qteParPersonne": 80, "unite": "g" },
-      { "alimentId": "tomates", "qteParPersonne": 100, "unite": "g" }
-    ]
-  },
-  {
-    "id": "din-poulet-courgettes",
-    "nom": "Poulet & courgettes rôties",
-    "typeRepas": "diner",
-    "ingredients": [
-      { "alimentId": "poulet", "qteParPersonne": 130, "unite": "g" },
-      { "alimentId": "courgette", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "brocoli", "qteParPersonne": 100, "unite": "g" }
-    ]
-  },
-  {
-    "id": "din-saumon-epinards",
-    "nom": "Saumon & épinards",
-    "typeRepas": "diner",
-    "ingredients": [
-      { "alimentId": "saumon", "qteParPersonne": 130, "unite": "g" },
-      { "alimentId": "epinards", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "champignons", "qteParPersonne": 100, "unite": "g" }
-    ]
-  },
-  {
-    "id": "din-dinde-ratatouille",
-    "nom": "Dinde & ratatouille",
-    "typeRepas": "diner",
-    "ingredients": [
-      { "alimentId": "dinde", "qteParPersonne": 130, "unite": "g" },
-      { "alimentId": "aubergine", "qteParPersonne": 100, "unite": "g" },
-      { "alimentId": "courgette", "qteParPersonne": 100, "unite": "g" },
-      { "alimentId": "poivron", "qteParPersonne": 80, "unite": "g" },
-      { "alimentId": "tomates", "qteParPersonne": 100, "unite": "g" }
-    ]
-  },
-  {
-    "id": "din-crevettes-wok",
-    "nom": "Wok de crevettes & légumes",
-    "typeRepas": "diner",
-    "ingredients": [
-      { "alimentId": "crevettes", "qteParPersonne": 130, "unite": "g" },
-      { "alimentId": "brocoli", "qteParPersonne": 120, "unite": "g" },
-      { "alimentId": "poivron", "qteParPersonne": 100, "unite": "g" },
-      { "alimentId": "champignons", "qteParPersonne": 80, "unite": "g" }
-    ]
-  },
-  {
-    "id": "din-tofu-legumes",
-    "nom": "Tofu & légumes vapeur",
-    "typeRepas": "diner",
-    "ingredients": [
-      { "alimentId": "tofu", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "chou-fleur", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "haricots-verts", "qteParPersonne": 100, "unite": "g" }
-    ]
-  },
-  {
-    "id": "din-truite-fenouil",
-    "nom": "Truite & fenouil braisé",
-    "typeRepas": "diner",
-    "ingredients": [
-      { "alimentId": "truite", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "fenouil", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "epinards", "qteParPersonne": 100, "unite": "g" }
-    ]
-  },
-  {
-    "id": "din-dorade-legumes",
-    "nom": "Dorade & asperges",
-    "typeRepas": "diner",
-    "ingredients": [
-      { "alimentId": "dorade", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "asperge", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "tomates", "qteParPersonne": 100, "unite": "g" }
-    ]
-  },
-  {
-    "id": "din-oeufs-champignons",
-    "nom": "Œufs brouillés & champignons",
-    "typeRepas": "diner",
-    "ingredients": [
-      { "alimentId": "oeufs", "qteParPersonne": 3, "unite": "pièce" },
-      { "alimentId": "champignons", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "epinards", "qteParPersonne": 100, "unite": "g" }
-    ]
-  },
-  {
-    "id": "din-poulet-salade",
-    "nom": "Salade de poulet & crudités",
-    "typeRepas": "diner",
-    "ingredients": [
-      { "alimentId": "poulet", "qteParPersonne": 120, "unite": "g" },
-      { "alimentId": "salade", "qteParPersonne": 80, "unite": "g" },
-      { "alimentId": "concombre", "qteParPersonne": 100, "unite": "g" },
-      { "alimentId": "tomates", "qteParPersonne": 100, "unite": "g" }
+      {
+        "alimentId": "skyr",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "noisettes",
+        "qteParPersonne": 20,
+        "unite": "g"
+      }
     ]
   },
   {
@@ -372,22 +295,53 @@
     "nom": "Pâtes au thon (exemple interdit le soir)",
     "typeRepas": "diner",
     "ingredients": [
-      { "alimentId": "pates", "qteParPersonne": 80, "unite": "g" },
-      { "alimentId": "thon", "qteParPersonne": 100, "unite": "g" },
-      { "alimentId": "tomates", "qteParPersonne": 100, "unite": "g" }
+      {
+        "alimentId": "pates",
+        "qteParPersonne": 80,
+        "unite": "g"
+      },
+      {
+        "alimentId": "thon",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "tomates",
+        "qteParPersonne": 100,
+        "unite": "g"
+      }
     ]
   },
-
   {
     "id": "pdj-bol-poire-cannelle",
     "nom": "Bol skyr, poire rôtie, chia & cannelle",
     "typeRepas": "petit-dejeuner",
     "ingredients": [
-      { "alimentId": "skyr", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "flocons-avoine", "qteParPersonne": 20, "unite": "g" },
-      { "alimentId": "graines-chia", "qteParPersonne": 10, "unite": "g" },
-      { "alimentId": "poire", "qteParPersonne": 1, "unite": "pièce" },
-      { "alimentId": "cannelle", "qteParPersonne": 1, "unite": "c. à café" }
+      {
+        "alimentId": "skyr",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "flocons-avoine",
+        "qteParPersonne": 20,
+        "unite": "g"
+      },
+      {
+        "alimentId": "graines-chia",
+        "qteParPersonne": 10,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poire",
+        "qteParPersonne": 1,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "cannelle",
+        "qteParPersonne": 1,
+        "unite": "c. à café"
+      }
     ]
   },
   {
@@ -395,189 +349,58 @@
     "nom": "Tartines seigle, feta, avocat & menthe",
     "typeRepas": "petit-dejeuner",
     "ingredients": [
-      { "alimentId": "pain-seigle", "qteParPersonne": 60, "unite": "g" },
-      { "alimentId": "feta", "qteParPersonne": 40, "unite": "g" },
-      { "alimentId": "avocat", "qteParPersonne": 50, "unite": "g" },
-      { "alimentId": "menthe", "qteParPersonne": 5, "unite": "g" },
-      { "alimentId": "huile-olive", "qteParPersonne": 5, "unite": "ml" }
+      {
+        "alimentId": "pain-seigle",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "feta",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "avocat",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "menthe",
+        "qteParPersonne": 5,
+        "unite": "g"
+      },
+      {
+        "alimentId": "huile-olive",
+        "qteParPersonne": 5,
+        "unite": "ml"
+      }
     ]
   },
-
-  {
-    "id": "dej-poulet-citron-boulgour",
-    "nom": "Poulet mariné citron-origan, boulgour & courgettes grillées",
-    "typeRepas": "dejeuner",
-    "ingredients": [
-      { "alimentId": "poulet", "qteParPersonne": 130, "unite": "g" },
-      { "alimentId": "boulgour", "qteParPersonne": 60, "unite": "g" },
-      { "alimentId": "courgette", "qteParPersonne": 120, "unite": "g" },
-      { "alimentId": "poivron", "qteParPersonne": 80, "unite": "g" },
-      { "alimentId": "citron", "qteParPersonne": 0.25, "unite": "pièce" },
-      { "alimentId": "origan", "qteParPersonne": 1, "unite": "c. à café" },
-      { "alimentId": "huile-olive", "qteParPersonne": 10, "unite": "ml" }
-    ]
-  },
-  {
-    "id": "dej-boulettes-boeuf-semoule",
-    "nom": "Boulettes de bœuf au cumin, semoule & aubergines",
-    "typeRepas": "dejeuner",
-    "ingredients": [
-      { "alimentId": "boeuf-hache", "qteParPersonne": 120, "unite": "g" },
-      { "alimentId": "semoule", "qteParPersonne": 60, "unite": "g" },
-      { "alimentId": "aubergine", "qteParPersonne": 100, "unite": "g" },
-      { "alimentId": "tomates", "qteParPersonne": 100, "unite": "g" },
-      { "alimentId": "poivron", "qteParPersonne": 60, "unite": "g" },
-      { "alimentId": "cumin", "qteParPersonne": 1, "unite": "c. à café" },
-      { "alimentId": "coriandre-fraiche", "qteParPersonne": 5, "unite": "g" },
-      { "alimentId": "huile-olive", "qteParPersonne": 10, "unite": "ml" }
-    ]
-  },
-  {
-    "id": "dej-poulet-tikka-riz",
-    "nom": "Poulet tikka au yaourt, riz basmati & épinards au curcuma",
-    "typeRepas": "dejeuner",
-    "ingredients": [
-      { "alimentId": "poulet", "qteParPersonne": 130, "unite": "g" },
-      { "alimentId": "riz-basmati", "qteParPersonne": 60, "unite": "g" },
-      { "alimentId": "epinards", "qteParPersonne": 120, "unite": "g" },
-      { "alimentId": "tomates", "qteParPersonne": 80, "unite": "g" },
-      { "alimentId": "yaourt-nature", "qteParPersonne": 40, "unite": "g" },
-      { "alimentId": "garam-masala", "qteParPersonne": 1, "unite": "c. à café" },
-      { "alimentId": "curcuma", "qteParPersonne": 1, "unite": "c. à café" },
-      { "alimentId": "gingembre", "qteParPersonne": 5, "unite": "g" }
-    ]
-  },
-  {
-    "id": "dej-saumon-teriyaki-riz",
-    "nom": "Saumon teriyaki, riz & brocoli au sésame",
-    "typeRepas": "dejeuner",
-    "ingredients": [
-      { "alimentId": "saumon", "qteParPersonne": 130, "unite": "g" },
-      { "alimentId": "riz", "qteParPersonne": 60, "unite": "g" },
-      { "alimentId": "brocoli", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "sauce-soja", "qteParPersonne": 15, "unite": "ml" },
-      { "alimentId": "gingembre", "qteParPersonne": 5, "unite": "g" },
-      { "alimentId": "graines-sesame", "qteParPersonne": 5, "unite": "g" }
-    ]
-  },
-  {
-    "id": "dej-bowl-mexicain-poulet",
-    "nom": "Bowl mexicain poulet épicé, quinoa, maïs & avocat",
-    "typeRepas": "dejeuner",
-    "ingredients": [
-      { "alimentId": "poulet", "qteParPersonne": 130, "unite": "g" },
-      { "alimentId": "quinoa", "qteParPersonne": 60, "unite": "g" },
-      { "alimentId": "mais", "qteParPersonne": 60, "unite": "g" },
-      { "alimentId": "poivron", "qteParPersonne": 80, "unite": "g" },
-      { "alimentId": "tomates", "qteParPersonne": 80, "unite": "g" },
-      { "alimentId": "avocat", "qteParPersonne": 50, "unite": "g" },
-      { "alimentId": "cumin", "qteParPersonne": 1, "unite": "c. à café" },
-      { "alimentId": "paprika", "qteParPersonne": 1, "unite": "c. à café" },
-      { "alimentId": "coriandre-fraiche", "qteParPersonne": 5, "unite": "g" }
-    ]
-  },
-  {
-    "id": "dej-dahl-lentilles-coco",
-    "nom": "Dahl de lentilles corail au lait de coco & épinards",
-    "typeRepas": "dejeuner",
-    "ingredients": [
-      { "alimentId": "lentilles", "qteParPersonne": 70, "unite": "g" },
-      { "alimentId": "lait-coco", "qteParPersonne": 60, "unite": "ml" },
-      { "alimentId": "epinards", "qteParPersonne": 100, "unite": "g" },
-      { "alimentId": "tomates", "qteParPersonne": 100, "unite": "g" },
-      { "alimentId": "oignon", "qteParPersonne": 40, "unite": "g" },
-      { "alimentId": "curcuma", "qteParPersonne": 1, "unite": "c. à café" },
-      { "alimentId": "cumin", "qteParPersonne": 1, "unite": "c. à café" },
-      { "alimentId": "gingembre", "qteParPersonne": 5, "unite": "g" }
-    ]
-  },
-
-  {
-    "id": "din-dorade-fenouil",
-    "nom": "Dorade, fenouil braisé, tomates & olives au thym",
-    "typeRepas": "diner",
-    "effort": "cuisine",
-    "ingredients": [
-      { "alimentId": "dorade", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "fenouil", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "tomates", "qteParPersonne": 100, "unite": "g" },
-      { "alimentId": "olives", "qteParPersonne": 20, "unite": "g" },
-      { "alimentId": "thym", "qteParPersonne": 1, "unite": "c. à café" },
-      { "alimentId": "huile-olive", "qteParPersonne": 10, "unite": "ml" }
-    ]
-  },
-  {
-    "id": "din-wok-crevettes-sesame",
-    "nom": "Wok de crevettes au gingembre, brocoli & sésame",
-    "typeRepas": "diner",
-    "effort": "cuisine",
-    "ingredients": [
-      { "alimentId": "crevettes", "qteParPersonne": 130, "unite": "g" },
-      { "alimentId": "brocoli", "qteParPersonne": 120, "unite": "g" },
-      { "alimentId": "poivron", "qteParPersonne": 100, "unite": "g" },
-      { "alimentId": "champignons", "qteParPersonne": 80, "unite": "g" },
-      { "alimentId": "gingembre", "qteParPersonne": 5, "unite": "g" },
-      { "alimentId": "sauce-soja", "qteParPersonne": 15, "unite": "ml" },
-      { "alimentId": "graines-sesame", "qteParPersonne": 5, "unite": "g" }
-    ]
-  },
-  {
-    "id": "din-poulet-epices-legumes",
-    "nom": "Poulet aux épices, courgettes & aubergines rôties",
-    "typeRepas": "diner",
-    "effort": "cuisine",
-    "ingredients": [
-      { "alimentId": "poulet", "qteParPersonne": 130, "unite": "g" },
-      { "alimentId": "courgette", "qteParPersonne": 120, "unite": "g" },
-      { "alimentId": "aubergine", "qteParPersonne": 100, "unite": "g" },
-      { "alimentId": "poivron", "qteParPersonne": 80, "unite": "g" },
-      { "alimentId": "ras-el-hanout", "qteParPersonne": 1, "unite": "c. à café" },
-      { "alimentId": "paprika", "qteParPersonne": 1, "unite": "c. à café" },
-      { "alimentId": "menthe", "qteParPersonne": 5, "unite": "g" },
-      { "alimentId": "huile-olive", "qteParPersonne": 10, "unite": "ml" }
-    ]
-  },
-  {
-    "id": "din-curry-cabillaud-coco",
-    "nom": "Curry de cabillaud au lait de coco & épinards",
-    "typeRepas": "diner",
-    "effort": "cuisine",
-    "ingredients": [
-      { "alimentId": "cabillaud", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "lait-coco", "qteParPersonne": 60, "unite": "ml" },
-      { "alimentId": "epinards", "qteParPersonne": 120, "unite": "g" },
-      { "alimentId": "tomates", "qteParPersonne": 100, "unite": "g" },
-      { "alimentId": "curry", "qteParPersonne": 1, "unite": "c. à café" },
-      { "alimentId": "gingembre", "qteParPersonne": 5, "unite": "g" },
-      { "alimentId": "coriandre-fraiche", "qteParPersonne": 5, "unite": "g" }
-    ]
-  },
-  {
-    "id": "din-dinde-mexicaine",
-    "nom": "Poêlée de dinde épicée, poivrons, courgette & avocat",
-    "typeRepas": "diner",
-    "effort": "cuisine",
-    "ingredients": [
-      { "alimentId": "dinde", "qteParPersonne": 130, "unite": "g" },
-      { "alimentId": "poivron", "qteParPersonne": 100, "unite": "g" },
-      { "alimentId": "courgette", "qteParPersonne": 100, "unite": "g" },
-      { "alimentId": "tomates", "qteParPersonne": 100, "unite": "g" },
-      { "alimentId": "avocat", "qteParPersonne": 50, "unite": "g" },
-      { "alimentId": "cumin", "qteParPersonne": 1, "unite": "c. à café" },
-      { "alimentId": "paprika", "qteParPersonne": 1, "unite": "c. à café" },
-      { "alimentId": "coriandre-fraiche", "qteParPersonne": 5, "unite": "g" }
-    ]
-  },
-
   {
     "id": "col-skyr-miel-cannelle",
     "nom": "Skyr, miel, cannelle & amandes",
     "typeRepas": "collation",
     "ingredients": [
-      { "alimentId": "skyr", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "amandes", "qteParPersonne": 15, "unite": "g" },
-      { "alimentId": "miel", "qteParPersonne": 5, "unite": "g" },
-      { "alimentId": "cannelle", "qteParPersonne": 1, "unite": "c. à café" }
+      {
+        "alimentId": "skyr",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "amandes",
+        "qteParPersonne": 15,
+        "unite": "g"
+      },
+      {
+        "alimentId": "miel",
+        "qteParPersonne": 5,
+        "unite": "g"
+      },
+      {
+        "alimentId": "cannelle",
+        "qteParPersonne": 1,
+        "unite": "c. à café"
+      }
     ]
   },
   {
@@ -585,37 +408,98 @@
     "nom": "Yaourt grec, pistaches & cannelle",
     "typeRepas": "collation",
     "ingredients": [
-      { "alimentId": "yaourt-grec", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "pistaches", "qteParPersonne": 20, "unite": "g" },
-      { "alimentId": "cannelle", "qteParPersonne": 1, "unite": "c. à café" }
+      {
+        "alimentId": "yaourt-grec",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "pistaches",
+        "qteParPersonne": 20,
+        "unite": "g"
+      },
+      {
+        "alimentId": "cannelle",
+        "qteParPersonne": 1,
+        "unite": "c. à café"
+      }
     ]
   },
-
   {
     "id": "pdj-quiche-epinards-ricotta",
     "nom": "Quiche épinards & ricotta",
     "typeRepas": "petit-dejeuner",
-    "typesRepas": ["petit-dejeuner", "dejeuner"],
+    "typesRepas": [
+      "petit-dejeuner",
+      "dejeuner"
+    ],
     "ingredients": [
-      { "alimentId": "pate-tarte", "qteParPersonne": 60, "unite": "g" },
-      { "alimentId": "oeufs", "qteParPersonne": 3, "unite": "pièce" },
-      { "alimentId": "ricotta", "qteParPersonne": 80, "unite": "g" },
-      { "alimentId": "epinards", "qteParPersonne": 120, "unite": "g" },
-      { "alimentId": "parmesan", "qteParPersonne": 20, "unite": "g" },
-      { "alimentId": "oignon", "qteParPersonne": 30, "unite": "g" }
+      {
+        "alimentId": "pate-tarte",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 3,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "ricotta",
+        "qteParPersonne": 80,
+        "unite": "g"
+      },
+      {
+        "alimentId": "epinards",
+        "qteParPersonne": 120,
+        "unite": "g"
+      },
+      {
+        "alimentId": "parmesan",
+        "qteParPersonne": 20,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 30,
+        "unite": "g"
+      }
     ]
   },
   {
     "id": "pdj-quiche-saumon-brocoli",
     "nom": "Quiche saumon & brocoli",
     "typeRepas": "petit-dejeuner",
-    "typesRepas": ["petit-dejeuner", "dejeuner"],
+    "typesRepas": [
+      "petit-dejeuner",
+      "dejeuner"
+    ],
     "ingredients": [
-      { "alimentId": "pate-tarte", "qteParPersonne": 60, "unite": "g" },
-      { "alimentId": "oeufs", "qteParPersonne": 3, "unite": "pièce" },
-      { "alimentId": "saumon", "qteParPersonne": 80, "unite": "g" },
-      { "alimentId": "brocoli", "qteParPersonne": 120, "unite": "g" },
-      { "alimentId": "fromage-blanc", "qteParPersonne": 60, "unite": "g" }
+      {
+        "alimentId": "pate-tarte",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 3,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "saumon",
+        "qteParPersonne": 80,
+        "unite": "g"
+      },
+      {
+        "alimentId": "brocoli",
+        "qteParPersonne": 120,
+        "unite": "g"
+      },
+      {
+        "alimentId": "fromage-blanc",
+        "qteParPersonne": 60,
+        "unite": "g"
+      }
     ]
   },
   {
@@ -623,23 +507,26 @@
     "nom": "Velouté de potiron",
     "typeRepas": "petit-dejeuner",
     "ingredients": [
-      { "alimentId": "potiron", "qteParPersonne": 250, "unite": "g" },
-      { "alimentId": "oignon", "qteParPersonne": 40, "unite": "g" },
-      { "alimentId": "fromage-blanc", "qteParPersonne": 40, "unite": "g" },
-      { "alimentId": "huile-olive", "qteParPersonne": 5, "unite": "ml" }
-    ]
-  },
-  {
-    "id": "din-soupe-verte-oeuf",
-    "nom": "Soupe de légumes verts & œuf poché",
-    "typeRepas": "diner",
-    "effort": "simple",
-    "ingredients": [
-      { "alimentId": "courgette", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "brocoli", "qteParPersonne": 100, "unite": "g" },
-      { "alimentId": "epinards", "qteParPersonne": 80, "unite": "g" },
-      { "alimentId": "oignon", "qteParPersonne": 40, "unite": "g" },
-      { "alimentId": "oeufs", "qteParPersonne": 2, "unite": "pièce" }
+      {
+        "alimentId": "potiron",
+        "qteParPersonne": 250,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "fromage-blanc",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "huile-olive",
+        "qteParPersonne": 5,
+        "unite": "ml"
+      }
     ]
   },
   {
@@ -647,52 +534,4830 @@
     "nom": "Soupe poireaux & pommes de terre",
     "typeRepas": "petit-dejeuner",
     "ingredients": [
-      { "alimentId": "poireau", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "pommes-terre", "qteParPersonne": 100, "unite": "g" },
-      { "alimentId": "oignon", "qteParPersonne": 40, "unite": "g" },
-      { "alimentId": "lait", "qteParPersonne": 60, "unite": "ml" }
+      {
+        "alimentId": "poireau",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "pommes-terre",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "lait",
+        "qteParPersonne": 60,
+        "unite": "ml"
+      }
     ]
   },
-
   {
     "id": "quiche-epinards-ricotta-sanspate",
     "nom": "Quiche sans pâte épinards & ricotta",
     "typeRepas": "petit-dejeuner",
-    "typesRepas": ["petit-dejeuner", "dejeuner", "diner"],
+    "typesRepas": [
+      "petit-dejeuner",
+      "dejeuner",
+      "diner"
+    ],
     "ingredients": [
-      { "alimentId": "oeufs", "qteParPersonne": 3, "unite": "pièce" },
-      { "alimentId": "ricotta", "qteParPersonne": 80, "unite": "g" },
-      { "alimentId": "epinards", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "parmesan", "qteParPersonne": 20, "unite": "g" },
-      { "alimentId": "oignon", "qteParPersonne": 30, "unite": "g" }
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 3,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "ricotta",
+        "qteParPersonne": 80,
+        "unite": "g"
+      },
+      {
+        "alimentId": "epinards",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "parmesan",
+        "qteParPersonne": 20,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 30,
+        "unite": "g"
+      }
     ]
   },
   {
     "id": "quiche-saumon-brocoli-sanspate",
     "nom": "Quiche sans pâte saumon & brocoli",
     "typeRepas": "petit-dejeuner",
-    "typesRepas": ["petit-dejeuner", "dejeuner", "diner"],
+    "typesRepas": [
+      "petit-dejeuner",
+      "dejeuner",
+      "diner"
+    ],
     "ingredients": [
-      { "alimentId": "oeufs", "qteParPersonne": 3, "unite": "pièce" },
-      { "alimentId": "saumon", "qteParPersonne": 100, "unite": "g" },
-      { "alimentId": "brocoli", "qteParPersonne": 150, "unite": "g" },
-      { "alimentId": "fromage-blanc", "qteParPersonne": 60, "unite": "g" }
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 3,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "saumon",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "brocoli",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "fromage-blanc",
+        "qteParPersonne": 60,
+        "unite": "g"
+      }
     ]
   },
   {
-    "id": "fajitas-poulet",
-    "nom": "Fajitas de poulet (tortillas en option)",
-    "typeRepas": "dejeuner",
-    "typesRepas": ["dejeuner", "diner"],
+    "id": "pdj-porridge-pomme-cannelle",
+    "nom": "Porridge pomme & cannelle",
+    "typeRepas": "petit-dejeuner",
     "ingredients": [
-      { "alimentId": "poulet", "qteParPersonne": 130, "unite": "g" },
-      { "alimentId": "poivron", "qteParPersonne": 120, "unite": "g" },
-      { "alimentId": "oignon", "qteParPersonne": 40, "unite": "g" },
-      { "alimentId": "tomates", "qteParPersonne": 80, "unite": "g" },
-      { "alimentId": "avocat", "qteParPersonne": 40, "unite": "g" },
-      { "alimentId": "cumin", "qteParPersonne": 1, "unite": "c. à café" },
-      { "alimentId": "paprika", "qteParPersonne": 1, "unite": "c. à café" },
-      { "alimentId": "wraps", "qteParPersonne": 2, "unite": "pièce", "adaptable": true }
+      {
+        "alimentId": "flocons-avoine",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "lait",
+        "qteParPersonne": 150,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "pomme",
+        "qteParPersonne": 1,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "noix",
+        "qteParPersonne": 15,
+        "unite": "g"
+      },
+      {
+        "alimentId": "cannelle",
+        "qteParPersonne": 1,
+        "unite": "c. à café"
+      }
+    ]
+  },
+  {
+    "id": "pdj-skyr-poire-noix",
+    "nom": "Bol skyr, poire & noix",
+    "typeRepas": "petit-dejeuner",
+    "ingredients": [
+      {
+        "alimentId": "skyr",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "flocons-avoine",
+        "qteParPersonne": 20,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poire",
+        "qteParPersonne": 1,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "noix",
+        "qteParPersonne": 15,
+        "unite": "g"
+      },
+      {
+        "alimentId": "cannelle",
+        "qteParPersonne": 1,
+        "unite": "c. à café"
+      }
+    ]
+  },
+  {
+    "id": "veloute-courge-lentilles",
+    "nom": "Velouté de courge & lentilles corail",
+    "typeRepas": "petit-dejeuner",
+    "typesRepas": [
+      "petit-dejeuner",
+      "dejeuner"
+    ],
+    "ingredients": [
+      {
+        "alimentId": "courge",
+        "qteParPersonne": 200,
+        "unite": "g"
+      },
+      {
+        "alimentId": "lentilles",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "lait-coco",
+        "qteParPersonne": 40,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "curcuma",
+        "qteParPersonne": 1,
+        "unite": "c. à café"
+      }
+    ]
+  },
+  {
+    "id": "cabillaud-mediterraneen",
+    "nom": "Filets de cabillaud à la méditerranéenne",
+    "typeRepas": "diner",
+    "typesRepas": [
+      "dejeuner",
+      "diner"
+    ],
+    "provenance": {
+      "nom": "FOOBY (Coop)",
+      "url": "https://fooby.ch/fr/recettes/amp.id-15995.html"
+    },
+    "ingredients": [
+      {
+        "alimentId": "cabillaud",
+        "qteParPersonne": 180,
+        "unite": "g"
+      },
+      {
+        "alimentId": "tomates",
+        "qteParPersonne": 125,
+        "unite": "g"
+      },
+      {
+        "alimentId": "olives",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "capres",
+        "qteParPersonne": 15,
+        "unite": "g"
+      },
+      {
+        "alimentId": "huile-olive",
+        "qteParPersonne": 8,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "potage-poireau-poire",
+    "nom": "Potage de poireaux à la poire",
+    "typeRepas": "petit-dejeuner",
+    "typesRepas": [
+      "petit-dejeuner",
+      "dejeuner"
+    ],
+    "provenance": {
+      "nom": "FOOBY (Coop)",
+      "url": "https://fooby.ch/fr/recettes/amp.id-22024.html"
+    },
+    "ingredients": [
+      {
+        "alimentId": "poireau",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poire",
+        "qteParPersonne": 75,
+        "unite": "g"
+      },
+      {
+        "alimentId": "pommes-terre",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.25,
+        "unite": "gousse"
+      },
+      {
+        "alimentId": "creme-fraiche",
+        "qteParPersonne": 75,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "lardons",
+        "qteParPersonne": 20,
+        "unite": "g"
+      },
+      {
+        "alimentId": "thym",
+        "qteParPersonne": 2,
+        "unite": "g"
+      },
+      {
+        "alimentId": "cannelle",
+        "qteParPersonne": 1,
+        "unite": "pincée"
+      }
+    ]
+  },
+  {
+    "id": "salade-lentilles-courge",
+    "nom": "Salade de lentilles et de courge",
+    "typeRepas": "dejeuner",
+    "typesRepas": [
+      "dejeuner"
+    ],
+    "provenance": {
+      "nom": "FOOBY (Coop)",
+      "url": "https://fooby.ch/fr/recettes/amp.id-18682.html"
+    },
+    "ingredients": [
+      {
+        "alimentId": "lentilles",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "courge",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "pois-chiches",
+        "qteParPersonne": 55,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 20,
+        "unite": "g"
+      },
+      {
+        "alimentId": "huile-olive",
+        "qteParPersonne": 12,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "persil",
+        "qteParPersonne": 5,
+        "unite": "g"
+      },
+      {
+        "alimentId": "citron",
+        "qteParPersonne": 0.25,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "cumin",
+        "qteParPersonne": 1,
+        "unite": "c. à café"
+      },
+      {
+        "alimentId": "curry",
+        "qteParPersonne": 1,
+        "unite": "c. à café"
+      }
+    ]
+  },
+  {
+    "id": "pr-pdj-omelette-asperges",
+    "nom": "Omelette aux asperges & parmesan",
+    "typeRepas": "petit-dejeuner",
+    "ingredients": [
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 3,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "asperge",
+        "qteParPersonne": 120,
+        "unite": "g"
+      },
+      {
+        "alimentId": "epinards",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "parmesan",
+        "qteParPersonne": 20,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "pr-pdj-bol-skyr-fraises",
+    "nom": "Bol skyr, flocons & fraises",
+    "typeRepas": "petit-dejeuner",
+    "ingredients": [
+      {
+        "alimentId": "skyr",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "flocons-avoine",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "fraise",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "graines-chia",
+        "qteParPersonne": 10,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "pr-pdj-tartine-radis",
+    "nom": "Tartines fromage frais, radis & persil",
+    "typeRepas": "petit-dejeuner",
+    "ingredients": [
+      {
+        "alimentId": "pain-seigle",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "fromage-blanc",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "radis",
+        "qteParPersonne": 80,
+        "unite": "g"
+      },
+      {
+        "alimentId": "persil",
+        "qteParPersonne": 5,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "et-pdj-bol-fromageblanc-peche",
+    "nom": "Bol fromage blanc, flocons & pêche",
+    "typeRepas": "petit-dejeuner",
+    "ingredients": [
+      {
+        "alimentId": "fromage-blanc",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "flocons-avoine",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "peche",
+        "qteParPersonne": 1,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "amandes",
+        "qteParPersonne": 15,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "et-pdj-tartine-tomate-mozza",
+    "nom": "Tartines mozzarella, tomates & basilic",
+    "typeRepas": "petit-dejeuner",
+    "ingredients": [
+      {
+        "alimentId": "pain-seigle",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "mozzarella",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "tomates",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "basilic",
+        "qteParPersonne": 5,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "et-pdj-bol-framboises",
+    "nom": "Bol skyr, chia & framboises",
+    "typeRepas": "petit-dejeuner",
+    "ingredients": [
+      {
+        "alimentId": "skyr",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "flocons-avoine",
+        "qteParPersonne": 30,
+        "unite": "g"
+      },
+      {
+        "alimentId": "framboise",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "graines-chia",
+        "qteParPersonne": 10,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "au-pdj-porridge-poire-noisettes",
+    "nom": "Porridge poire & noisettes",
+    "typeRepas": "petit-dejeuner",
+    "ingredients": [
+      {
+        "alimentId": "flocons-avoine",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "lait",
+        "qteParPersonne": 150,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "poire",
+        "qteParPersonne": 1,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "noisettes",
+        "qteParPersonne": 15,
+        "unite": "g"
+      },
+      {
+        "alimentId": "cannelle",
+        "qteParPersonne": 1,
+        "unite": "c. à café"
+      }
+    ]
+  },
+  {
+    "id": "au-pdj-veloute-courge-chataignes",
+    "nom": "Velouté de courge & châtaignes",
+    "typeRepas": "petit-dejeuner",
+    "typesRepas": [
+      "petit-dejeuner",
+      "dejeuner"
+    ],
+    "ingredients": [
+      {
+        "alimentId": "courge",
+        "qteParPersonne": 200,
+        "unite": "g"
+      },
+      {
+        "alimentId": "chataignes",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "fromage-blanc",
+        "qteParPersonne": 40,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "au-pdj-bol-raisins-figue",
+    "nom": "Bol skyr, raisins & figue",
+    "typeRepas": "petit-dejeuner",
+    "ingredients": [
+      {
+        "alimentId": "skyr",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "flocons-avoine",
+        "qteParPersonne": 30,
+        "unite": "g"
+      },
+      {
+        "alimentId": "raisin",
+        "qteParPersonne": 80,
+        "unite": "g"
+      },
+      {
+        "alimentId": "figue",
+        "qteParPersonne": 1,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "noix",
+        "qteParPersonne": 15,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "un-pdj-oeufs-saumon-fume",
+    "nom": "Œufs brouillés & saumon fumé",
+    "typeRepas": "petit-dejeuner",
+    "ingredients": [
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 3,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "saumon-fume",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "epinards",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "avocat",
+        "qteParPersonne": 40,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "un-pdj-skyr-amandes-miel",
+    "nom": "Skyr, flocons, amandes & miel",
+    "typeRepas": "petit-dejeuner",
+    "ingredients": [
+      {
+        "alimentId": "skyr",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "flocons-avoine",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "amandes",
+        "qteParPersonne": 15,
+        "unite": "g"
+      },
+      {
+        "alimentId": "miel",
+        "qteParPersonne": 5,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "un-pdj-tartine-avocat-oeuf",
+    "nom": "Tartine complète, avocat & œuf",
+    "typeRepas": "petit-dejeuner",
+    "ingredients": [
+      {
+        "alimentId": "pain-complet",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "fromage-blanc",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "avocat",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 2,
+        "unite": "pièce"
+      }
+    ]
+  },
+  {
+    "id": "un-pdj-cottage-noix",
+    "nom": "Cottage cheese, flocons & noix",
+    "typeRepas": "petit-dejeuner",
+    "ingredients": [
+      {
+        "alimentId": "cottage-cheese",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "flocons-avoine",
+        "qteParPersonne": 30,
+        "unite": "g"
+      },
+      {
+        "alimentId": "noix",
+        "qteParPersonne": 15,
+        "unite": "g"
+      },
+      {
+        "alimentId": "cannelle",
+        "qteParPersonne": 1,
+        "unite": "c. à café"
+      }
+    ]
+  },
+  {
+    "id": "un-col-skyr-lin",
+    "nom": "Skyr & graines de lin",
+    "typeRepas": "collation",
+    "ingredients": [
+      {
+        "alimentId": "skyr",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "graines-lin",
+        "qteParPersonne": 10,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "un-col-fromageblanc-amandes",
+    "nom": "Fromage blanc & amandes",
+    "typeRepas": "collation",
+    "ingredients": [
+      {
+        "alimentId": "fromage-blanc",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "amandes",
+        "qteParPersonne": 20,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "un-col-yaourt-courge",
+    "nom": "Yaourt & graines de courge",
+    "typeRepas": "collation",
+    "ingredients": [
+      {
+        "alimentId": "yaourt-nature",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "graines-courge",
+        "qteParPersonne": 15,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "un-col-cottage-noisettes",
+    "nom": "Cottage cheese & noisettes",
+    "typeRepas": "collation",
+    "ingredients": [
+      {
+        "alimentId": "cottage-cheese",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "noisettes",
+        "qteParPersonne": 20,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "un-col-petitsuisse-tournesol",
+    "nom": "Petit-suisse & graines de tournesol",
+    "typeRepas": "collation",
+    "ingredients": [
+      {
+        "alimentId": "petit-suisse",
+        "qteParPersonne": 120,
+        "unite": "g"
+      },
+      {
+        "alimentId": "graines-tournesol",
+        "qteParPersonne": 15,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "un-col-fromageblanc-pistaches",
+    "nom": "Fromage blanc & pistaches",
+    "typeRepas": "collation",
+    "ingredients": [
+      {
+        "alimentId": "fromage-blanc",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "pistaches",
+        "qteParPersonne": 20,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "un-col-skyr-sesame",
+    "nom": "Skyr & graines de sésame",
+    "typeRepas": "collation",
+    "ingredients": [
+      {
+        "alimentId": "skyr",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "graines-sesame",
+        "qteParPersonne": 15,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "un-col-yaourtgrec-lin",
+    "nom": "Yaourt grec & graines de lin",
+    "typeRepas": "collation",
+    "ingredients": [
+      {
+        "alimentId": "yaourt-grec",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "graines-lin",
+        "qteParPersonne": 10,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "un-pdj-pancakes-proteines",
+    "nom": "Pancakes protéinés banane",
+    "typeRepas": "petit-dejeuner",
+    "ingredients": [
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 2,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "flocons-avoine",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "skyr",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "banane",
+        "qteParPersonne": 1,
+        "unite": "pièce"
+      }
+    ]
+  },
+  {
+    "id": "src-saumon-epinards-feta",
+    "nom": "Saumon aux épinards méditerranéens",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "FOOBY (Coop)",
+      "url": "https://fooby.ch/fr/recettes/20275/saumon-aux-epinards-mediterraneens"
+    },
+    "ingredients": [
+      {
+        "alimentId": "saumon",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "epinards",
+        "qteParPersonne": 200,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "tomates-sechees",
+        "qteParPersonne": 20,
+        "unite": "g"
+      },
+      {
+        "alimentId": "feta",
+        "qteParPersonne": 50,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-wok-crevettes-legumes",
+    "nom": "Légumes et crevettes au wok",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/legumes-et-crevettes-au-wok"
+    },
+    "ingredients": [
+      {
+        "alimentId": "crevettes",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "aubergine",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poivron",
+        "qteParPersonne": 70,
+        "unite": "g"
+      },
+      {
+        "alimentId": "kale",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "sauce-soja",
+        "qteParPersonne": 10,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "coriandre-fraiche",
+        "qteParPersonne": 5,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-poulet-haricots-verts",
+    "nom": "Poulet aux haricots verts",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/poulet-avec-haricots-verts-et-citron-vert"
+    },
+    "ingredients": [
+      {
+        "alimentId": "poulet",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "haricots-verts",
+        "qteParPersonne": 125,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "thym",
+        "qteParPersonne": 2,
+        "unite": "g"
+      },
+      {
+        "alimentId": "sauce-soja",
+        "qteParPersonne": 10,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src-poulet-asiatique",
+    "nom": "Poêlée de poulet à l'asiatique",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/poelee-de-legumes-et-de-poulet-a-lasiatique"
+    },
+    "ingredients": [
+      {
+        "alimentId": "poulet",
+        "qteParPersonne": 110,
+        "unite": "g"
+      },
+      {
+        "alimentId": "brocoli",
+        "qteParPersonne": 80,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poivron",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "champignons",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "sauce-soja",
+        "qteParPersonne": 10,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "piment",
+        "qteParPersonne": 1,
+        "unite": "c. à café"
+      },
+      {
+        "alimentId": "coriandre-fraiche",
+        "qteParPersonne": 5,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-poulet-brocoli-sesame",
+    "nom": "Poulet poêlé au brocoli & sésame",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM201211_77/poulet-poele-au-brocoli/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "poulet",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "brocoli",
+        "qteParPersonne": 90,
+        "unite": "g"
+      },
+      {
+        "alimentId": "chou",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "gingembre",
+        "qteParPersonne": 5,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.5,
+        "unite": "gousse"
+      },
+      {
+        "alimentId": "curry",
+        "qteParPersonne": 0.5,
+        "unite": "c. à café"
+      },
+      {
+        "alimentId": "graines-sesame",
+        "qteParPersonne": 5,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-gratin-choufleur-brocoli",
+    "nom": "Gratin chou-fleur, brocoli & poulet",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM200910_19/gratin-de-chou-fleur-et-de-brocoli-aux-des-de-poulet/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "brocoli",
+        "qteParPersonne": 75,
+        "unite": "g"
+      },
+      {
+        "alimentId": "chou-fleur",
+        "qteParPersonne": 75,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poulet",
+        "qteParPersonne": 65,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 1,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "creme-fraiche",
+        "qteParPersonne": 45,
+        "unite": "g"
+      },
+      {
+        "alimentId": "comte",
+        "qteParPersonne": 20,
+        "unite": "g"
+      },
+      {
+        "alimentId": "tomates",
+        "qteParPersonne": 40,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-perche-fenouil",
+    "nom": "Filets de perche & légumes au four",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM201105_77/filets-de-perche-et-legumes-au-four/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "perche",
+        "qteParPersonne": 120,
+        "unite": "g"
+      },
+      {
+        "alimentId": "fenouil",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "tomates",
+        "qteParPersonne": 75,
+        "unite": "g"
+      },
+      {
+        "alimentId": "olives",
+        "qteParPersonne": 12,
+        "unite": "g"
+      },
+      {
+        "alimentId": "huile-olive",
+        "qteParPersonne": 10,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src-saumon-courgette",
+    "nom": "Filet de saumon aux courgettes",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Betty Bossi",
+      "url": "https://bettybossi.ch/fr/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "saumon",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "courgette",
+        "qteParPersonne": 120,
+        "unite": "g"
+      },
+      {
+        "alimentId": "fromage-blanc",
+        "qteParPersonne": 40,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-quinoa-bowl-poulet",
+    "nom": "Quinoa bowl au poulet",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "FOOBY (Coop)",
+      "url": "https://fooby.ch/fr/recettes/20325/quinoa-bowl-"
+    },
+    "ingredients": [
+      {
+        "alimentId": "quinoa",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poulet",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "salade",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "amandes",
+        "qteParPersonne": 12,
+        "unite": "g"
+      },
+      {
+        "alimentId": "orange",
+        "qteParPersonne": 0.5,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "moutarde",
+        "qteParPersonne": 1,
+        "unite": "c. à café"
+      }
+    ]
+  },
+  {
+    "id": "src-buddha-bowl",
+    "nom": "Quinoa Buddha bowl",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "FOOBY (Coop)",
+      "url": "https://fooby.ch/fr/recettes/13400/quinoa-buddha-bowl"
+    },
+    "ingredients": [
+      {
+        "alimentId": "quinoa",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "patates-douces",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "salade",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "framboise",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "feta",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "tomates",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "cresson",
+        "qteParPersonne": 10,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-dal-lentilles",
+    "nom": "Dhal de lentilles",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "FOOBY (Coop)",
+      "url": "https://fooby.ch/fr/recettes/14562/dhal-de-lentilles"
+    },
+    "ingredients": [
+      {
+        "alimentId": "lentilles",
+        "qteParPersonne": 75,
+        "unite": "g"
+      },
+      {
+        "alimentId": "tomates",
+        "qteParPersonne": 200,
+        "unite": "g"
+      },
+      {
+        "alimentId": "yaourt-nature",
+        "qteParPersonne": 30,
+        "unite": "g"
+      },
+      {
+        "alimentId": "curry",
+        "qteParPersonne": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "alimentId": "huile-olive",
+        "qteParPersonne": 5,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src-curry-courge-poischiches",
+    "nom": "Curry courge & pois chiches",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/curry-a-la-courge-et-aux-pois-chiches-avec-riz-au-jasmin/895844"
+    },
+    "ingredients": [
+      {
+        "alimentId": "pois-chiches",
+        "qteParPersonne": 70,
+        "unite": "g"
+      },
+      {
+        "alimentId": "courge",
+        "qteParPersonne": 200,
+        "unite": "g"
+      },
+      {
+        "alimentId": "lait-coco",
+        "qteParPersonne": 125,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "epinards",
+        "qteParPersonne": 30,
+        "unite": "g"
+      },
+      {
+        "alimentId": "riz",
+        "qteParPersonne": 70,
+        "unite": "g"
+      },
+      {
+        "alimentId": "curry",
+        "qteParPersonne": 1,
+        "unite": "c. à soupe"
+      }
+    ]
+  },
+  {
+    "id": "src-chana-masala",
+    "nom": "Chana masala (pois chiches aux tomates)",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/curry-de-pois-chiches-aux-tomates"
+    },
+    "ingredients": [
+      {
+        "alimentId": "pois-chiches",
+        "qteParPersonne": 120,
+        "unite": "g"
+      },
+      {
+        "alimentId": "tomates",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.5,
+        "unite": "gousse"
+      },
+      {
+        "alimentId": "gingembre",
+        "qteParPersonne": 5,
+        "unite": "g"
+      },
+      {
+        "alimentId": "garam-masala",
+        "qteParPersonne": 0.5,
+        "unite": "c. à café"
+      },
+      {
+        "alimentId": "curry",
+        "qteParPersonne": 0.5,
+        "unite": "c. à café"
+      },
+      {
+        "alimentId": "coriandre-fraiche",
+        "qteParPersonne": 5,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-curry-legumes-indien",
+    "nom": "Curry de légumes indien au four",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/curry-de-legumes-indien-au-four"
+    },
+    "ingredients": [
+      {
+        "alimentId": "carottes",
+        "qteParPersonne": 200,
+        "unite": "g"
+      },
+      {
+        "alimentId": "pois-chiches",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "lait-coco",
+        "qteParPersonne": 60,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "curry",
+        "qteParPersonne": 1,
+        "unite": "c. à café"
+      },
+      {
+        "alimentId": "amandes",
+        "qteParPersonne": 10,
+        "unite": "g"
+      },
+      {
+        "alimentId": "coriandre-fraiche",
+        "qteParPersonne": 5,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-poke-bowl",
+    "nom": "Poké bowl au saumon",
+    "typeRepas": "dejeuner",
+    "typesRepas": [
+      "dejeuner",
+      "diner"
+    ],
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/poke-bowl-au-saumon"
+    },
+    "ingredients": [
+      {
+        "alimentId": "saumon",
+        "qteParPersonne": 120,
+        "unite": "g"
+      },
+      {
+        "alimentId": "riz",
+        "qteParPersonne": 80,
+        "unite": "g",
+        "remplacePar": "chou-fleur"
+      },
+      {
+        "alimentId": "concombre",
+        "qteParPersonne": 75,
+        "unite": "g"
+      },
+      {
+        "alimentId": "avocat",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "sauce-soja",
+        "qteParPersonne": 10,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "graines-sesame",
+        "qteParPersonne": 5,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-gratin-gnocchi",
+    "nom": "Gratin de gnocchi aux légumes",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM200411_60_A/gratin-de-gnocchi-aux-legumes/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "gnocchi",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "epinards",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "tomates",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ricotta",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "comte",
+        "qteParPersonne": 15,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-curry-poulet-riz",
+    "nom": "Curry de poulet & riz aux légumes",
+    "typeRepas": "dejeuner",
+    "typesRepas": [
+      "dejeuner",
+      "diner"
+    ],
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM201501_59_B/curry-de-poulet-et-riz-aux-legumes/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "poulet",
+        "qteParPersonne": 125,
+        "unite": "g"
+      },
+      {
+        "alimentId": "riz",
+        "qteParPersonne": 75,
+        "unite": "g",
+        "remplacePar": "chou-fleur"
+      },
+      {
+        "alimentId": "poireau",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "chou",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "creme-fraiche",
+        "qteParPersonne": 10,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "curry",
+        "qteParPersonne": 1,
+        "unite": "c. à café"
+      }
+    ]
+  },
+  {
+    "id": "src-overnight-oats-framboises",
+    "nom": "Overnight oats aux framboises",
+    "typeRepas": "petit-dejeuner",
+    "provenance": {
+      "nom": "FOOBY (Coop)",
+      "url": "https://fooby.ch/fr/recettes/25106/overnight-oats-with-raspberries"
+    },
+    "ingredients": [
+      {
+        "alimentId": "flocons-avoine",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "lait",
+        "qteParPersonne": 100,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "yaourt-nature",
+        "qteParPersonne": 45,
+        "unite": "g"
+      },
+      {
+        "alimentId": "framboise",
+        "qteParPersonne": 75,
+        "unite": "g"
+      },
+      {
+        "alimentId": "amandes",
+        "qteParPersonne": 10,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-overnight-oats-cacao",
+    "nom": "Overnight oats au cacao & poire",
+    "typeRepas": "petit-dejeuner",
+    "provenance": {
+      "nom": "FOOBY (Coop)",
+      "url": "https://fooby.ch/fr/recettes/19440/cacao-overnight-oats"
+    },
+    "ingredients": [
+      {
+        "alimentId": "flocons-avoine",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "lait",
+        "qteParPersonne": 100,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "poire",
+        "qteParPersonne": 0.5,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "yaourt-nature",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "puree-amande",
+        "qteParPersonne": 1,
+        "unite": "c. à café"
+      },
+      {
+        "alimentId": "cannelle",
+        "qteParPersonne": 1,
+        "unite": "pincée"
+      }
+    ]
+  },
+  {
+    "id": "src-pancakes-proteines",
+    "nom": "Pancakes protéinés",
+    "typeRepas": "petit-dejeuner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/pancakes-proteines"
+    },
+    "ingredients": [
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 1,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "skyr",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "son-avoine",
+        "qteParPersonne": 15,
+        "unite": "g"
+      },
+      {
+        "alimentId": "farine",
+        "qteParPersonne": 20,
+        "unite": "g"
+      },
+      {
+        "alimentId": "amandes",
+        "qteParPersonne": 5,
+        "unite": "g"
+      },
+      {
+        "alimentId": "framboise",
+        "qteParPersonne": 25,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-shakshuka-verte",
+    "nom": "Shakshuka verte",
+    "typeRepas": "petit-dejeuner",
+    "typesRepas": [
+      "petit-dejeuner",
+      "diner"
+    ],
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/shakshuka-verte"
+    },
+    "ingredients": [
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 2,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "poireau",
+        "qteParPersonne": 75,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poivron",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "epinards",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 15,
+        "unite": "g"
+      },
+      {
+        "alimentId": "cumin",
+        "qteParPersonne": 0.5,
+        "unite": "c. à café"
+      }
+    ]
+  },
+  {
+    "id": "src-shakshuka",
+    "nom": "Shakshuka",
+    "typeRepas": "petit-dejeuner",
+    "typesRepas": [
+      "petit-dejeuner",
+      "dejeuner"
+    ],
+    "provenance": {
+      "nom": "FOOBY (Coop)",
+      "url": "https://fooby.ch/fr/recettes/13273/shakshuka"
+    },
+    "ingredients": [
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 2,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "tomates",
+        "qteParPersonne": 200,
+        "unite": "g"
+      },
+      {
+        "alimentId": "haricots-rouges",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 15,
+        "unite": "g"
+      },
+      {
+        "alimentId": "harissa",
+        "qteParPersonne": 1,
+        "unite": "c. à café"
+      },
+      {
+        "alimentId": "cumin",
+        "qteParPersonne": 0.5,
+        "unite": "c. à café"
+      }
+    ]
+  },
+  {
+    "id": "src-quiche-epinards",
+    "nom": "Quiche œufs-épinards",
+    "typeRepas": "petit-dejeuner",
+    "typesRepas": [
+      "petit-dejeuner",
+      "dejeuner"
+    ],
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM201504_81/quiche-oeufs-epinards/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "pate-tarte",
+        "qteParPersonne": 30,
+        "unite": "g"
+      },
+      {
+        "alimentId": "epinards",
+        "qteParPersonne": 70,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 1,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "creme-fraiche",
+        "qteParPersonne": 40,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "comte",
+        "qteParPersonne": 10,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-veloute-courge",
+    "nom": "Velouté de courge",
+    "typeRepas": "petit-dejeuner",
+    "typesRepas": [
+      "petit-dejeuner",
+      "dejeuner"
+    ],
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/CHDO201612_62/veloute-de-courge/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "courge",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "carottes",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 15,
+        "unite": "g"
+      },
+      {
+        "alimentId": "fromage-blanc",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ras-el-hanout",
+        "qteParPersonne": 0.5,
+        "unite": "c. à café"
+      }
+    ]
+  },
+  {
+    "id": "src-veloute-poireaux",
+    "nom": "Velouté de poireaux",
+    "typeRepas": "petit-dejeuner",
+    "typesRepas": [
+      "petit-dejeuner",
+      "dejeuner"
+    ],
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM201303_71/veloute-de-poireaux/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "poireau",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "pommes-terre",
+        "qteParPersonne": 30,
+        "unite": "g"
+      },
+      {
+        "alimentId": "lardons",
+        "qteParPersonne": 30,
+        "unite": "g"
+      },
+      {
+        "alimentId": "creme-fraiche",
+        "qteParPersonne": 25,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "persil",
+        "qteParPersonne": 5,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-perche-choufleur",
+    "nom": "Filets de perche au beurre citronné & chou-fleur",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/filets-de-perche-au-beurre-citronne-avec-chou-fleur"
+    },
+    "ingredients": [
+      {
+        "alimentId": "perche",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "chou-fleur",
+        "qteParPersonne": 125,
+        "unite": "g"
+      },
+      {
+        "alimentId": "beurre",
+        "qteParPersonne": 15,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-assiette-mer",
+    "nom": "Assiette de la mer, courgette & fenouil",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/assiette-de-la-mer/39908"
+    },
+    "ingredients": [
+      {
+        "alimentId": "thon",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "saint-jacques",
+        "qteParPersonne": 75,
+        "unite": "g"
+      },
+      {
+        "alimentId": "crevettes",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "courgette",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "fenouil",
+        "qteParPersonne": 110,
+        "unite": "g"
+      },
+      {
+        "alimentId": "graines-sesame",
+        "qteParPersonne": 3,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-papillote-cabillaud",
+    "nom": "Papillote de cabillaud, poireau & céleri",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/papillotes-de-legumes-et-cabillaud"
+    },
+    "ingredients": [
+      {
+        "alimentId": "cabillaud",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poireau",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "celeri",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "thym",
+        "qteParPersonne": 2,
+        "unite": "g"
+      },
+      {
+        "alimentId": "huile-colza",
+        "qteParPersonne": 5,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src-bar-legumes",
+    "nom": "Bar aux légumes & olives",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/bar-aux-legumes-et-aux-olives"
+    },
+    "ingredients": [
+      {
+        "alimentId": "bar",
+        "qteParPersonne": 180,
+        "unite": "g"
+      },
+      {
+        "alimentId": "courgette",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "tomates-sechees",
+        "qteParPersonne": 15,
+        "unite": "g"
+      },
+      {
+        "alimentId": "olives",
+        "qteParPersonne": 15,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 1,
+        "unite": "gousse"
+      },
+      {
+        "alimentId": "basilic",
+        "qteParPersonne": 5,
+        "unite": "g"
+      },
+      {
+        "alimentId": "huile-olive",
+        "qteParPersonne": 12,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src-maquereau-poivrons",
+    "nom": "Maquereau & poivrons",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/maquereau-et-poivrons"
+    },
+    "ingredients": [
+      {
+        "alimentId": "maquereau",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poivron",
+        "qteParPersonne": 250,
+        "unite": "g"
+      },
+      {
+        "alimentId": "thym",
+        "qteParPersonne": 2,
+        "unite": "g"
+      },
+      {
+        "alimentId": "huile-olive",
+        "qteParPersonne": 8,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src-saumon-romanesco",
+    "nom": "Saumon au four & chou romanesco",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "FOOBY (Coop)",
+      "url": "https://fooby.ch/fr/recettes/12504/oven-baked-salmon-with-romanesco-broccoli"
+    },
+    "ingredients": [
+      {
+        "alimentId": "saumon",
+        "qteParPersonne": 160,
+        "unite": "g"
+      },
+      {
+        "alimentId": "brocoli",
+        "qteParPersonne": 200,
+        "unite": "g"
+      },
+      {
+        "alimentId": "beurre",
+        "qteParPersonne": 10,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-cabillaud-shiitake",
+    "nom": "Cabillaud, épinards & champignons au wasabi",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/cabillaud-sur-lit-d-epinards-avec-shiitakes-et-beurre-au-wasabi"
+    },
+    "ingredients": [
+      {
+        "alimentId": "cabillaud",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "epinards",
+        "qteParPersonne": 125,
+        "unite": "g"
+      },
+      {
+        "alimentId": "champignons",
+        "qteParPersonne": 80,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.5,
+        "unite": "gousse"
+      },
+      {
+        "alimentId": "sauce-soja",
+        "qteParPersonne": 5,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "beurre",
+        "qteParPersonne": 10,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-poulet-courgettes",
+    "nom": "Poêlée de courgettes au poulet",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM201005_75/poelee-de-courgettes-au-poulet/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "poulet",
+        "qteParPersonne": 125,
+        "unite": "g"
+      },
+      {
+        "alimentId": "courgette",
+        "qteParPersonne": 75,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.25,
+        "unite": "gousse"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 12,
+        "unite": "g"
+      },
+      {
+        "alimentId": "creme-fraiche",
+        "qteParPersonne": 45,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src-brochettes-viande",
+    "nom": "Brochettes de viande & poivron",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/brochettes-grillees-de-viande-et-de-poivron"
+    },
+    "ingredients": [
+      {
+        "alimentId": "porc-filet",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poulet",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poivron",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.5,
+        "unite": "gousse"
+      },
+      {
+        "alimentId": "paprika",
+        "qteParPersonne": 0.25,
+        "unite": "c. à café"
+      },
+      {
+        "alimentId": "huile-colza",
+        "qteParPersonne": 10,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src-veau-zurichoise",
+    "nom": "Émincé de veau à la zurichoise",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM201401_83/emince-de-veau-a-la-zurichoise/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "veau",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "champignons",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "creme-fraiche",
+        "qteParPersonne": 50,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "persil",
+        "qteParPersonne": 3,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-curry-agneau",
+    "nom": "Curry d'agneau au pak-choï",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/curry-indien-a-l-agneau-et-au-pak-choi"
+    },
+    "ingredients": [
+      {
+        "alimentId": "agneau",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "chou",
+        "qteParPersonne": 90,
+        "unite": "g"
+      },
+      {
+        "alimentId": "lait-coco",
+        "qteParPersonne": 75,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "tomates",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "yaourt-nature",
+        "qteParPersonne": 45,
+        "unite": "g"
+      },
+      {
+        "alimentId": "curry",
+        "qteParPersonne": 1,
+        "unite": "c. à café"
+      }
+    ]
+  },
+  {
+    "id": "src-agneau-aubergines",
+    "nom": "Agneau braisé aux aubergines",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/ragout-d-agneau-aux-aubergines"
+    },
+    "ingredients": [
+      {
+        "alimentId": "agneau",
+        "qteParPersonne": 180,
+        "unite": "g"
+      },
+      {
+        "alimentId": "aubergine",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.75,
+        "unite": "gousse"
+      },
+      {
+        "alimentId": "tomates-sechees",
+        "qteParPersonne": 37,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-boeuf-stroganoff",
+    "nom": "Émincé de bœuf Stroganoff",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/KB_FT2002_104/emince-de-boeuf-stroganoff/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "boeuf-steak",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poivron",
+        "qteParPersonne": 120,
+        "unite": "g"
+      },
+      {
+        "alimentId": "creme-fraiche",
+        "qteParPersonne": 50,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "cornichons",
+        "qteParPersonne": 10,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-poelee-porc-legumes",
+    "nom": "Poêlée de légumes & escalopes de porc",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM201306_87_B/poelee-de-legumes-et-escalopes/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "porc-filet",
+        "qteParPersonne": 125,
+        "unite": "g"
+      },
+      {
+        "alimentId": "brocoli",
+        "qteParPersonne": 75,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poivron",
+        "qteParPersonne": 75,
+        "unite": "g"
+      },
+      {
+        "alimentId": "champignons",
+        "qteParPersonne": 60,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-boeuf-kale",
+    "nom": "Émincé de bœuf au chou kale",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/emince-de-boeuf-avec-chou-frise"
+    },
+    "ingredients": [
+      {
+        "alimentId": "boeuf-steak",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "kale",
+        "qteParPersonne": 75,
+        "unite": "g"
+      },
+      {
+        "alimentId": "huile-colza",
+        "qteParPersonne": 10,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src-dinde-radis",
+    "nom": "Escalope de dinde & salade de radis",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/escalope-de-dinde-avec-salade-de-radis-longs"
+    },
+    "ingredients": [
+      {
+        "alimentId": "dinde",
+        "qteParPersonne": 140,
+        "unite": "g"
+      },
+      {
+        "alimentId": "radis",
+        "qteParPersonne": 125,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "gingembre",
+        "qteParPersonne": 5,
+        "unite": "g"
+      },
+      {
+        "alimentId": "graines-sesame",
+        "qteParPersonne": 5,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-tofu-stirfry",
+    "nom": "Stir-fry de tofu & légumes",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/stir-fry-de-tofu"
+    },
+    "ingredients": [
+      {
+        "alimentId": "tofu",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "brocoli",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poivron",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.5,
+        "unite": "gousse"
+      },
+      {
+        "alimentId": "sauce-soja",
+        "qteParPersonne": 5,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "graines-sesame",
+        "qteParPersonne": 5,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-frittata-legumes",
+    "nom": "Frittata aubergine & courgette",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/CHDO201612_22/frittata/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 2,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "aubergine",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "courgette",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poivron",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 20,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.5,
+        "unite": "gousse"
+      }
+    ]
+  },
+  {
+    "id": "src-frittata-verte",
+    "nom": "Frittata aux légumes verts",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Betty Bossi",
+      "url": "https://www.bettybossi.ch/fr/recettes/recette/frittata-aux-ufs-10007238/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 2,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "brocoli",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "fenouil",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poireau",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "epinards",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "olives",
+        "qteParPersonne": 12,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-oeufs-chanterelles",
+    "nom": "Œufs au plat & champignons (low carb)",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM201509_70_A/oeufs-au-plat-et-chanterelles-low-carb/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 2,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "champignons",
+        "qteParPersonne": 125,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poireau",
+        "qteParPersonne": 200,
+        "unite": "g"
+      },
+      {
+        "alimentId": "beurre",
+        "qteParPersonne": 5,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-oeufs-epinards",
+    "nom": "Œuf & pousses d'épinards à la crème",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM200806_76_B/oeuf-a-la-coque-et-pousses-depinards/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 1,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "epinards",
+        "qteParPersonne": 250,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.5,
+        "unite": "gousse"
+      },
+      {
+        "alimentId": "creme-fraiche",
+        "qteParPersonne": 10,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src-omelette-champ-creme",
+    "nom": "Omelette aux champignons à la crème",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/omelette-aux-champignons-a-la-creme"
+    },
+    "ingredients": [
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 2,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "champignons",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "creme-fraiche",
+        "qteParPersonne": 25,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "persil",
+        "qteParPersonne": 3,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-tofu-pimientos",
+    "nom": "Dés de tofu, poivrons & champignons",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/des-de-tofu-avec-pimientos-et-champignons"
+    },
+    "ingredients": [
+      {
+        "alimentId": "tofu",
+        "qteParPersonne": 65,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poivron",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "champignons",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "miso",
+        "qteParPersonne": 6,
+        "unite": "g"
+      },
+      {
+        "alimentId": "huile-colza",
+        "qteParPersonne": 10,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src-tofu-croustillant",
+    "nom": "Tofu croustillant aux champignons",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/tofu-croustillant-aux-champignons"
+    },
+    "ingredients": [
+      {
+        "alimentId": "tofu",
+        "qteParPersonne": 115,
+        "unite": "g"
+      },
+      {
+        "alimentId": "champignons",
+        "qteParPersonne": 75,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 15,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.5,
+        "unite": "gousse"
+      },
+      {
+        "alimentId": "gingembre",
+        "qteParPersonne": 3,
+        "unite": "g"
+      },
+      {
+        "alimentId": "sauce-soja",
+        "qteParPersonne": 15,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src-frittata-poivrons",
+    "nom": "Frittata aux poivrons",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "750g",
+      "url": "https://www.750g.com/fritata-aux-poivons-r32855.htm"
+    },
+    "ingredients": [
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 1.25,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "poivron",
+        "qteParPersonne": 120,
+        "unite": "g"
+      },
+      {
+        "alimentId": "tomates",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.25,
+        "unite": "gousse"
+      },
+      {
+        "alimentId": "echalote",
+        "qteParPersonne": 12,
+        "unite": "g"
+      },
+      {
+        "alimentId": "huile-olive",
+        "qteParPersonne": 5,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src-tempeh-cacahuetes",
+    "nom": "Tempeh, champignons & sauce cacahuète",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/tempeh-avec-sauce-aux-cacahouetes"
+    },
+    "ingredients": [
+      {
+        "alimentId": "tempeh",
+        "qteParPersonne": 125,
+        "unite": "g"
+      },
+      {
+        "alimentId": "champignons",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 12,
+        "unite": "g"
+      },
+      {
+        "alimentId": "beurre-cacahuete",
+        "qteParPersonne": 12,
+        "unite": "g"
+      },
+      {
+        "alimentId": "lait-coco",
+        "qteParPersonne": 60,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "sauce-soja",
+        "qteParPersonne": 10,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "menthe",
+        "qteParPersonne": 2,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-risotto-champignons",
+    "nom": "Risotto aux champignons",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "Ricardo",
+      "url": "https://www.ricardocuisine.com/recettes/9973-risotto-aux-champignons-le-meilleur"
+    },
+    "ingredients": [
+      {
+        "alimentId": "riz",
+        "qteParPersonne": 105,
+        "unite": "g"
+      },
+      {
+        "alimentId": "champignons",
+        "qteParPersonne": 170,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.5,
+        "unite": "gousse"
+      },
+      {
+        "alimentId": "beurre",
+        "qteParPersonne": 14,
+        "unite": "g"
+      },
+      {
+        "alimentId": "echalote",
+        "qteParPersonne": 12,
+        "unite": "g"
+      },
+      {
+        "alimentId": "parmesan",
+        "qteParPersonne": 26,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-chili-con-carne",
+    "nom": "Chili con carne",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "750g",
+      "url": "https://www.750g.com/chili-con-carne-r82156.htm"
+    },
+    "ingredients": [
+      {
+        "alimentId": "boeuf-hache",
+        "qteParPersonne": 125,
+        "unite": "g"
+      },
+      {
+        "alimentId": "haricots-rouges",
+        "qteParPersonne": 125,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poivron",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "tomates",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "riz",
+        "qteParPersonne": 75,
+        "unite": "g"
+      },
+      {
+        "alimentId": "cumin",
+        "qteParPersonne": 0.5,
+        "unite": "c. à café"
+      },
+      {
+        "alimentId": "piment",
+        "qteParPersonne": 0.5,
+        "unite": "c. à café"
+      }
+    ]
+  },
+  {
+    "id": "src-pad-thai",
+    "nom": "Pad thaï aux crevettes",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "750g",
+      "url": "https://www.750g.com/les-nouilles-thailandaises-pad-thai-r9599.htm"
+    },
+    "ingredients": [
+      {
+        "alimentId": "nouilles",
+        "qteParPersonne": 62,
+        "unite": "g"
+      },
+      {
+        "alimentId": "crevettes",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 0.5,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.25,
+        "unite": "gousse"
+      },
+      {
+        "alimentId": "sauce-soja",
+        "qteParPersonne": 8,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "piment",
+        "qteParPersonne": 0.25,
+        "unite": "c. à café"
+      }
+    ]
+  },
+  {
+    "id": "src-gratin-pates",
+    "nom": "Gratin de pâtes au jambon & légumes",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM201104_75/gratin-de-pates-aux-legumes-et-au-jambon/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "pates",
+        "qteParPersonne": 90,
+        "unite": "g"
+      },
+      {
+        "alimentId": "jambon",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "salade",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "carottes",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "creme-fraiche",
+        "qteParPersonne": 50,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 1,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "comte",
+        "qteParPersonne": 25,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-tofu-aigredoux",
+    "nom": "Tofu à l'aigre-doux",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "Betty Bossi",
+      "url": "https://www.bettybossi.ch/fr/recettes/recette/tofu-a-laigre-doux-10001259/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "tofu",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "echalote",
+        "qteParPersonne": 37,
+        "unite": "g"
+      },
+      {
+        "alimentId": "courgette",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "sauce-soja",
+        "qteParPersonne": 5,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "gingembre",
+        "qteParPersonne": 3,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ananas",
+        "qteParPersonne": 125,
+        "unite": "g"
+      },
+      {
+        "alimentId": "chou",
+        "qteParPersonne": 37,
+        "unite": "g"
+      },
+      {
+        "alimentId": "riz",
+        "qteParPersonne": 75,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-butter-chicken",
+    "nom": "Poulet au beurre (butter chicken)",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/poulet-au-beurre/19513965"
+    },
+    "ingredients": [
+      {
+        "alimentId": "poulet",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.5,
+        "unite": "gousse"
+      },
+      {
+        "alimentId": "gingembre",
+        "qteParPersonne": 5,
+        "unite": "g"
+      },
+      {
+        "alimentId": "yaourt-nature",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "curry",
+        "qteParPersonne": 0.5,
+        "unite": "c. à soupe"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "beurre",
+        "qteParPersonne": 10,
+        "unite": "g"
+      },
+      {
+        "alimentId": "tomates",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "lait-coco",
+        "qteParPersonne": 50,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src-tikka-masala",
+    "nom": "Poulet tikka masala",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "FOOBY (Coop)",
+      "url": "https://fooby.ch/fr/recettes/16004/chicken-tikka-masala"
+    },
+    "ingredients": [
+      {
+        "alimentId": "poulet",
+        "qteParPersonne": 170,
+        "unite": "g"
+      },
+      {
+        "alimentId": "yaourt-grec",
+        "qteParPersonne": 75,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poivron",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "tomates",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "garam-masala",
+        "qteParPersonne": 0.75,
+        "unite": "c. à soupe"
+      },
+      {
+        "alimentId": "cumin",
+        "qteParPersonne": 0.25,
+        "unite": "c. à café"
+      }
+    ]
+  },
+  {
+    "id": "src-teriyaki-bowl",
+    "nom": "Teriyaki bowl aux légumes",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "FOOBY (Coop)",
+      "url": "https://fooby.ch/fr/recettes/25994/teriyaki-bowl-"
+    },
+    "ingredients": [
+      {
+        "alimentId": "riz",
+        "qteParPersonne": 80,
+        "unite": "g"
+      },
+      {
+        "alimentId": "champignons",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "carottes",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 10,
+        "unite": "g"
+      },
+      {
+        "alimentId": "chou-rouge",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "sauce-soja",
+        "qteParPersonne": 25,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "huile-colza",
+        "qteParPersonne": 10,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src-nouilles-pakchoi",
+    "nom": "Nouilles sautées au pak-choï & poulet",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/nouilles-sautees-au-pak-choi-et-au-poulet/39597"
+    },
+    "ingredients": [
+      {
+        "alimentId": "nouilles",
+        "qteParPersonne": 75,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poulet",
+        "qteParPersonne": 105,
+        "unite": "g"
+      },
+      {
+        "alimentId": "chou",
+        "qteParPersonne": 125,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "graines-sesame",
+        "qteParPersonne": 5,
+        "unite": "g"
+      },
+      {
+        "alimentId": "sauce-soja",
+        "qteParPersonne": 8,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src-fajitas-poulet",
+    "nom": "Fajitas au poulet",
+    "typeRepas": "dejeuner",
+    "typesRepas": [
+      "dejeuner",
+      "diner"
+    ],
+    "provenance": {
+      "nom": "750g",
+      "url": "https://www.750g.com/fajitas-au-poulet-tomates-et-poivrons-r206615.htm"
+    },
+    "ingredients": [
+      {
+        "alimentId": "poulet",
+        "qteParPersonne": 125,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poivron",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "huile-olive",
+        "qteParPersonne": 5,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "paprika",
+        "qteParPersonne": 0.5,
+        "unite": "c. à café"
+      },
+      {
+        "alimentId": "cumin",
+        "qteParPersonne": 0.5,
+        "unite": "c. à café"
+      },
+      {
+        "alimentId": "wraps",
+        "qteParPersonne": 2,
+        "unite": "pièce",
+        "adaptable": true
+      }
+    ]
+  },
+  {
+    "id": "src2-truite-grillee",
+    "nom": "Truite grillée, huile aux herbes & courgettes",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "FOOBY (Coop)",
+      "url": "https://fooby.ch/fr/recettes/27696/grilled-trout-with-herb-oil"
+    },
+    "ingredients": [
+      {
+        "alimentId": "truite",
+        "qteParPersonne": 180,
+        "unite": "g"
+      },
+      {
+        "alimentId": "courgette",
+        "qteParPersonne": 120,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.25,
+        "unite": "gousse"
+      },
+      {
+        "alimentId": "persil",
+        "qteParPersonne": 3,
+        "unite": "g"
+      },
+      {
+        "alimentId": "huile-olive",
+        "qteParPersonne": 10,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src2-calmars-salade",
+    "nom": "Salade de calmars grillés",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Ricardo",
+      "url": "https://www.ricardocuisine.com/recettes/5071-salade-de-calmars-grilles-et-mayonnaise-epicee"
+    },
+    "ingredients": [
+      {
+        "alimentId": "calamar",
+        "qteParPersonne": 170,
+        "unite": "g"
+      },
+      {
+        "alimentId": "roquette",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.5,
+        "unite": "gousse"
+      },
+      {
+        "alimentId": "persil",
+        "qteParPersonne": 3,
+        "unite": "g"
+      },
+      {
+        "alimentId": "huile-olive",
+        "qteParPersonne": 15,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src2-dorade-acquapazza",
+    "nom": "Dorade pochée à l'acqua pazza",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "FOOBY (Coop)",
+      "url": "https://fooby.ch/fr/recettes/28231/poached-sea-bream-with-vegetables--orata-all-acqua-pazza-"
+    },
+    "ingredients": [
+      {
+        "alimentId": "dorade",
+        "qteParPersonne": 90,
+        "unite": "g"
+      },
+      {
+        "alimentId": "crevettes",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "tomates",
+        "qteParPersonne": 125,
+        "unite": "g"
+      },
+      {
+        "alimentId": "fenouil",
+        "qteParPersonne": 62,
+        "unite": "g"
+      },
+      {
+        "alimentId": "capres",
+        "qteParPersonne": 10,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.5,
+        "unite": "gousse"
+      }
+    ]
+  },
+  {
+    "id": "src2-perche-asperges",
+    "nom": "Rouleaux de perche à l'aneth sur asperges",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM201105_16/rouleaux-de-poisson-a-laneth-sur-lit-dasperges/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "perche",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "asperge",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 15,
+        "unite": "g"
+      },
+      {
+        "alimentId": "creme-fraiche",
+        "qteParPersonne": 30,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "moutarde",
+        "qteParPersonne": 0.25,
+        "unite": "c. à café"
+      }
+    ]
+  },
+  {
+    "id": "src2-saumon-vapeur",
+    "nom": "Saumon asiatique à la vapeur",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Ricardo",
+      "url": "https://www.ricardocuisine.com/recettes/4830-saumon-asiatique-a-la-vapeur"
+    },
+    "ingredients": [
+      {
+        "alimentId": "saumon",
+        "qteParPersonne": 170,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 20,
+        "unite": "g"
+      },
+      {
+        "alimentId": "sauce-soja",
+        "qteParPersonne": 15,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "gingembre",
+        "qteParPersonne": 5,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.5,
+        "unite": "gousse"
+      }
+    ]
+  },
+  {
+    "id": "src2-moules-tomates",
+    "nom": "Moules aux tomates",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/moules-aux-tomates/66123"
+    },
+    "ingredients": [
+      {
+        "alimentId": "moules",
+        "qteParPersonne": 500,
+        "unite": "g"
+      },
+      {
+        "alimentId": "tomates",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "echalote",
+        "qteParPersonne": 15,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.75,
+        "unite": "gousse"
+      },
+      {
+        "alimentId": "huile-olive",
+        "qteParPersonne": 8,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "persil",
+        "qteParPersonne": 3,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src2-cabillaud-peperonata",
+    "nom": "Cabillaud grillé & peperonata",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "FOOBY (Coop)",
+      "url": "https://fooby.ch/fr/recettes/17736/grilled-fish-with-peperonata"
+    },
+    "ingredients": [
+      {
+        "alimentId": "cabillaud",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poivron",
+        "qteParPersonne": 200,
+        "unite": "g"
+      },
+      {
+        "alimentId": "basilic",
+        "qteParPersonne": 5,
+        "unite": "g"
+      },
+      {
+        "alimentId": "huile-olive",
+        "qteParPersonne": 10,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src2-truite-epinards",
+    "nom": "Truite à l'estragon sur lit d'épinards",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM200804_83/truite-a-lestragon-sur-lit-depinards/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "truite",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "epinards",
+        "qteParPersonne": 225,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.25,
+        "unite": "gousse"
+      },
+      {
+        "alimentId": "beurre",
+        "qteParPersonne": 5,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src2-lotte-brochette",
+    "nom": "Brochette de lotte aux légumes & chimichurri",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "FOOBY (Coop)",
+      "url": "https://fooby.ch/fr/recettes/15851/monkfish---vegetable-kebabs--"
+    },
+    "ingredients": [
+      {
+        "alimentId": "lotte",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poivron",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "courgette",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "echalote",
+        "qteParPersonne": 10,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.25,
+        "unite": "gousse"
+      },
+      {
+        "alimentId": "persil",
+        "qteParPersonne": 3,
+        "unite": "g"
+      },
+      {
+        "alimentId": "huile-olive",
+        "qteParPersonne": 12,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src2-poulet-moutarde",
+    "nom": "Poulet à la moutarde & champignons",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "750g",
+      "url": "https://www.750g.com/poulet-moutarde-champignons-r51302.htm"
+    },
+    "ingredients": [
+      {
+        "alimentId": "poulet",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "champignons",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "moutarde",
+        "qteParPersonne": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "alimentId": "creme-fraiche",
+        "qteParPersonne": 20,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src2-saltimbocca",
+    "nom": "Saltimbocca de veau & fondue de tomates",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM201606_65/saltimbocca-de-veau-et-fondue-de-tomates/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "veau",
+        "qteParPersonne": 120,
+        "unite": "g"
+      },
+      {
+        "alimentId": "jambon-cru",
+        "qteParPersonne": 20,
+        "unite": "g"
+      },
+      {
+        "alimentId": "tomates",
+        "qteParPersonne": 250,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.25,
+        "unite": "gousse"
+      },
+      {
+        "alimentId": "creme-fraiche",
+        "qteParPersonne": 15,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src2-boulettes-poulet",
+    "nom": "Boulettes de poulet au safran, courgettes & avocat",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/boulettes-de-poulet-au-safran-avec-puree-d-avocat-et-de-courgettes"
+    },
+    "ingredients": [
+      {
+        "alimentId": "poulet",
+        "qteParPersonne": 110,
+        "unite": "g"
+      },
+      {
+        "alimentId": "courgette",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "avocat",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.5,
+        "unite": "gousse"
+      },
+      {
+        "alimentId": "thym",
+        "qteParPersonne": 1,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src2-canard-legumes",
+    "nom": "Tournedos de canard & poêlée de légumes",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "750g",
+      "url": "https://www.750g.com/tournedos-de-canard-et-sa-poelee-de-legumes-minute-r37099.htm"
+    },
+    "ingredients": [
+      {
+        "alimentId": "canard",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "brocoli",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "haricots-verts",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poivron",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "tomates",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 25,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src2-dinde-poivrons",
+    "nom": "Émincés de dinde aux trois poivrons",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "750g",
+      "url": "https://www.750g.com/eminces-de-dinde-aux-trois-poivrons-r29240.htm"
+    },
+    "ingredients": [
+      {
+        "alimentId": "dinde",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poivron",
+        "qteParPersonne": 180,
+        "unite": "g"
+      },
+      {
+        "alimentId": "echalote",
+        "qteParPersonne": 20,
+        "unite": "g"
+      },
+      {
+        "alimentId": "creme-fraiche",
+        "qteParPersonne": 37,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "piment",
+        "qteParPersonne": 0.25,
+        "unite": "c. à café"
+      }
+    ]
+  },
+  {
+    "id": "src2-lapin-moutarde",
+    "nom": "Lapin à la moutarde",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "750g",
+      "url": "https://www.750g.com/lapin-a-la-moutarde-r204072.htm"
+    },
+    "ingredients": [
+      {
+        "alimentId": "lapin",
+        "qteParPersonne": 165,
+        "unite": "g"
+      },
+      {
+        "alimentId": "echalote",
+        "qteParPersonne": 20,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.75,
+        "unite": "gousse"
+      },
+      {
+        "alimentId": "moutarde",
+        "qteParPersonne": 1,
+        "unite": "c. à café"
+      },
+      {
+        "alimentId": "creme-fraiche",
+        "qteParPersonne": 40,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src2-poulet-asperges-morilles",
+    "nom": "Émincé de poulet aux asperges & champignons",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM200904_14/emince-de-poulet-aux-asperges-et-aux-morilles/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "poulet",
+        "qteParPersonne": 125,
+        "unite": "g"
+      },
+      {
+        "alimentId": "champignons",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "asperge",
+        "qteParPersonne": 62,
+        "unite": "g"
+      },
+      {
+        "alimentId": "echalote",
+        "qteParPersonne": 15,
+        "unite": "g"
+      },
+      {
+        "alimentId": "creme-fraiche",
+        "qteParPersonne": 25,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src2-cerf-champignons",
+    "nom": "Émincé de cerf aux champignons & poireau",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "FOOBY (Coop)",
+      "url": "https://fooby.ch/en/recipes/18487/strips-of-venison-with-mushroom-and-leek-sauce"
+    },
+    "ingredients": [
+      {
+        "alimentId": "cerf",
+        "qteParPersonne": 175,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poireau",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "champignons",
+        "qteParPersonne": 80,
+        "unite": "g"
+      },
+      {
+        "alimentId": "creme-fraiche",
+        "qteParPersonne": 50,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src2-poulet-farci",
+    "nom": "Blanc de poulet farci aux épinards",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM200911_12/blanc-de-poulet-farci-aux-epinards-et-sauce-aux-champignons/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "poulet",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "epinards",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "comte",
+        "qteParPersonne": 15,
+        "unite": "g"
+      },
+      {
+        "alimentId": "champignons",
+        "qteParPersonne": 62,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "creme-fraiche",
+        "qteParPersonne": 45,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src-bibimbap",
+    "nom": "Bibimbap",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "FOOBY (Coop)",
+      "url": "https://fooby.ch/fr/recettes/16348/bibimbap"
+    },
+    "ingredients": [
+      {
+        "alimentId": "boeuf-hache",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "riz",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "chou",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "carottes",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "champignons",
+        "qteParPersonne": 37,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 1,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "sauce-soja",
+        "qteParPersonne": 8,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "graines-sesame",
+        "qteParPersonne": 5,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-tajine-poulet",
+    "nom": "Tajine de poulet aux olives",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/tajine-de-poulet"
+    },
+    "ingredients": [
+      {
+        "alimentId": "poulet-cuisse",
+        "qteParPersonne": 160,
+        "unite": "g"
+      },
+      {
+        "alimentId": "carottes",
+        "qteParPersonne": 75,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "olives",
+        "qteParPersonne": 12,
+        "unite": "g"
+      },
+      {
+        "alimentId": "raisin",
+        "qteParPersonne": 10,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ras-el-hanout",
+        "qteParPersonne": 0.5,
+        "unite": "c. à café"
+      },
+      {
+        "alimentId": "semoule",
+        "qteParPersonne": 60,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-jambalaya",
+    "nom": "Jambalaya",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "750g",
+      "url": "https://www.750g.com/jambalaya-r85486.htm"
+    },
+    "ingredients": [
+      {
+        "alimentId": "crevettes",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "lardons",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "chorizo",
+        "qteParPersonne": 20,
+        "unite": "g"
+      },
+      {
+        "alimentId": "riz",
+        "qteParPersonne": 75,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poivron",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "tomates",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 15,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-nasi-goreng",
+    "nom": "Nasi goreng",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "750g",
+      "url": "https://www.750g.com/nasi-goreng-r25912.htm"
+    },
+    "ingredients": [
+      {
+        "alimentId": "riz",
+        "qteParPersonne": 75,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poulet",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "crevettes",
+        "qteParPersonne": 75,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 1,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 20,
+        "unite": "g"
+      },
+      {
+        "alimentId": "sauce-soja",
+        "qteParPersonne": 8,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "gingembre",
+        "qteParPersonne": 2,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-paella",
+    "nom": "Paella au poulet",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/PR_div_0516_03/paella-au-poulet/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "poulet",
+        "qteParPersonne": 125,
+        "unite": "g"
+      },
+      {
+        "alimentId": "riz",
+        "qteParPersonne": 62,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poivron",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "fenouil",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "petits-pois",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "tomates",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "olives",
+        "qteParPersonne": 15,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-gnocchi-saucisse",
+    "nom": "Gnocchi, sauce tomate, saucisse & fenouil",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "Ricardo",
+      "url": "https://www.ricardocuisine.com/recettes/8560-gnocchis-a-la-sauce-tomate-aux-saucisses-et-au-fenouil-tout-en-un"
+    },
+    "ingredients": [
+      {
+        "alimentId": "gnocchi",
+        "qteParPersonne": 112,
+        "unite": "g"
+      },
+      {
+        "alimentId": "boeuf-hache",
+        "qteParPersonne": 56,
+        "unite": "g"
+      },
+      {
+        "alimentId": "fenouil",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "tomates",
+        "qteParPersonne": 125,
+        "unite": "g"
+      },
+      {
+        "alimentId": "mozzarella",
+        "qteParPersonne": 28,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 15,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-riz-cantonais",
+    "nom": "Riz cantonais",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "750g",
+      "url": "https://www.750g.com/riz-cantonais-r37518.htm"
+    },
+    "ingredients": [
+      {
+        "alimentId": "riz",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 0.5,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "jambon",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "petits-pois",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.75,
+        "unite": "gousse"
+      }
+    ]
+  },
+  {
+    "id": "src-lasagnes-legumes",
+    "nom": "Lasagnes de légumes",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "750g",
+      "url": "https://www.750g.com/lasagnes-de-legumes-r95829.htm"
+    },
+    "ingredients": [
+      {
+        "alimentId": "pates",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "carottes",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "aubergine",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "courgette",
+        "qteParPersonne": 75,
+        "unite": "g"
+      },
+      {
+        "alimentId": "parmesan",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "lait",
+        "qteParPersonne": 125,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src-couscous-agneau",
+    "nom": "Couscous à l'agneau",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "750g",
+      "url": "https://www.750g.com/couscous-a-lagneau-r90519.htm"
+    },
+    "ingredients": [
+      {
+        "alimentId": "agneau",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "semoule",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "chou",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "pois-chiches",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "carottes",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "navet",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "courgette",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 15,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-keftas-taboule",
+    "nom": "Keftas de bœuf & taboulé au sumac",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "Ricardo",
+      "url": "https://www.ricardocuisine.com/recettes/9047-keftas-de-boeuf-taboule-et-sauce-au-sumac"
+    },
+    "ingredients": [
+      {
+        "alimentId": "boeuf-hache",
+        "qteParPersonne": 112,
+        "unite": "g"
+      },
+      {
+        "alimentId": "boulgour",
+        "qteParPersonne": 45,
+        "unite": "g"
+      },
+      {
+        "alimentId": "tomates",
+        "qteParPersonne": 70,
+        "unite": "g"
+      },
+      {
+        "alimentId": "persil",
+        "qteParPersonne": 17,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 15,
+        "unite": "g"
+      },
+      {
+        "alimentId": "menthe",
+        "qteParPersonne": 2,
+        "unite": "g"
+      },
+      {
+        "alimentId": "yaourt-grec",
+        "qteParPersonne": 30,
+        "unite": "g"
+      },
+      {
+        "alimentId": "cumin",
+        "qteParPersonne": 0.25,
+        "unite": "c. à café"
+      }
+    ]
+  },
+  {
+    "id": "src-oeufs-cocotte",
+    "nom": "Œufs en cocotte aux champignons",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/BK_VWSS2001_045/oeufs-en-cocotte-aux-morilles/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 1,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "champignons",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "creme-fraiche",
+        "qteParPersonne": 10,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "persil",
+        "qteParPersonne": 2,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-poivrons-farcis-oeuf",
+    "nom": "Poivrons farcis à l'œuf",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/poivrons-farcis-a-loeuf"
+    },
+    "ingredients": [
+      {
+        "alimentId": "poivron",
+        "qteParPersonne": 120,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 1,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "comte",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "huile-olive",
+        "qteParPersonne": 5,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "persil",
+        "qteParPersonne": 3,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-gratin-epinards-morilles",
+    "nom": "Gratin d'épinards aux champignons",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM200303_27/gratin-depinards-aux-morilles/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "epinards",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "champignons",
+        "qteParPersonne": 37,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "comte",
+        "qteParPersonne": 12,
+        "unite": "g"
+      },
+      {
+        "alimentId": "creme-fraiche",
+        "qteParPersonne": 45,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 0.5,
+        "unite": "pièce"
+      }
+    ]
+  },
+  {
+    "id": "src-galettes-courgettes",
+    "nom": "Galettes de courgettes",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM201505_72_A/galettes-de-courgettes/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "courgette",
+        "qteParPersonne": 225,
+        "unite": "g"
+      },
+      {
+        "alimentId": "farine",
+        "qteParPersonne": 18,
+        "unite": "g"
+      },
+      {
+        "alimentId": "comte",
+        "qteParPersonne": 18,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 1.5,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "yaourt-nature",
+        "qteParPersonne": 90,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.5,
+        "unite": "gousse"
+      }
+    ]
+  },
+  {
+    "id": "src-brochettes-tofu",
+    "nom": "Brochettes de tofu & légumes (low carb)",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/KO2022_SBLV_50/brochettes-de-tofu-et-legumes-marines-low-carb/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "tofu",
+        "qteParPersonne": 90,
+        "unite": "g"
+      },
+      {
+        "alimentId": "poivron",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "courgette",
+        "qteParPersonne": 60,
+        "unite": "g"
+      },
+      {
+        "alimentId": "champignons",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.25,
+        "unite": "gousse"
+      },
+      {
+        "alimentId": "thym",
+        "qteParPersonne": 1,
+        "unite": "g"
+      },
+      {
+        "alimentId": "huile-colza",
+        "qteParPersonne": 3,
+        "unite": "ml"
+      }
+    ]
+  },
+  {
+    "id": "src-courgettes-farcies",
+    "nom": "Courgettes farcies au séré",
+    "typeRepas": "diner",
+    "provenance": {
+      "nom": "Swissmilk",
+      "url": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM200103_31_MEN103B031A/courgettes-farcies-au-sere/"
+    },
+    "ingredients": [
+      {
+        "alimentId": "courgette",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "fromage-blanc",
+        "qteParPersonne": 30,
+        "unite": "g"
+      },
+      {
+        "alimentId": "comte",
+        "qteParPersonne": 20,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oeufs",
+        "qteParPersonne": 0.5,
+        "unite": "pièce"
+      },
+      {
+        "alimentId": "tomates",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.2,
+        "unite": "gousse"
+      }
+    ]
+  },
+  {
+    "id": "src-falafel",
+    "nom": "Falafel maison",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "750g",
+      "url": "https://www.750g.com/falafel-r58747.htm"
+    },
+    "ingredients": [
+      {
+        "alimentId": "pois-chiches",
+        "qteParPersonne": 112,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "ail",
+        "qteParPersonne": 0.5,
+        "unite": "gousse"
+      },
+      {
+        "alimentId": "persil",
+        "qteParPersonne": 5,
+        "unite": "g"
+      },
+      {
+        "alimentId": "cumin",
+        "qteParPersonne": 0.5,
+        "unite": "c. à café"
+      },
+      {
+        "alimentId": "farine",
+        "qteParPersonne": 12,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-gratin-brocoli",
+    "nom": "Gratin de brocoli & pommes de terre",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "Migusto (Migros)",
+      "url": "https://migusto.migros.ch/fr/recettes/gratin-de-brocoli/19539280"
+    },
+    "ingredients": [
+      {
+        "alimentId": "pommes-terre",
+        "qteParPersonne": 175,
+        "unite": "g"
+      },
+      {
+        "alimentId": "brocoli",
+        "qteParPersonne": 150,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "creme-fraiche",
+        "qteParPersonne": 87,
+        "unite": "ml"
+      },
+      {
+        "alimentId": "comte",
+        "qteParPersonne": 25,
+        "unite": "g"
+      }
+    ]
+  },
+  {
+    "id": "src-chili-sin-carne",
+    "nom": "Chili sin carne",
+    "typeRepas": "dejeuner",
+    "provenance": {
+      "nom": "750g",
+      "url": "https://www.750g.com/chili-sin-carne-r202918.htm"
+    },
+    "ingredients": [
+      {
+        "alimentId": "haricots-rouges",
+        "qteParPersonne": 80,
+        "unite": "g"
+      },
+      {
+        "alimentId": "tofu",
+        "qteParPersonne": 25,
+        "unite": "g"
+      },
+      {
+        "alimentId": "mais",
+        "qteParPersonne": 40,
+        "unite": "g"
+      },
+      {
+        "alimentId": "tomates",
+        "qteParPersonne": 100,
+        "unite": "g"
+      },
+      {
+        "alimentId": "oignon",
+        "qteParPersonne": 50,
+        "unite": "g"
+      },
+      {
+        "alimentId": "cumin",
+        "qteParPersonne": 0.25,
+        "unite": "c. à café"
+      },
+      {
+        "alimentId": "piment",
+        "qteParPersonne": 0.25,
+        "unite": "c. à café"
+      }
     ]
   }
 ]

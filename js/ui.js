@@ -220,11 +220,28 @@ function rendreRecettes(c) {
       const ul = el("ul");
       for (const ing of r.ingredients) {
         const al = alIdx[ing.alimentId];
+        let extra = "";
+        if (ing.remplacePar) {
+          const sub = alIdx[ing.remplacePar];
+          extra = ` (ou ${sub ? sub.nom : ing.remplacePar} pour un régime)`;
+        } else if (ing.adaptable) {
+          extra = " (retirable pour un régime)";
+        }
         ul.appendChild(el("li", {
-          text: `${al ? al.nom : ing.alimentId} — ~${arrondi(ing.qteParPersonne)} ${ing.unite} / pers.`
+          text: `${al ? al.nom : ing.alimentId} — ~${arrondi(ing.qteParPersonne)} ${ing.unite} / pers.${extra}`
         }));
       }
       bloc.appendChild(ul);
+      if (r.provenance && r.provenance.nom) {
+        const src = el("div", { class: "muted provenance" });
+        src.appendChild(document.createTextNode("Source : "));
+        if (r.provenance.url) {
+          src.appendChild(el("a", { href: r.provenance.url, target: "_blank", rel: "noopener", text: r.provenance.nom }));
+        } else {
+          src.appendChild(document.createTextNode(r.provenance.nom));
+        }
+        bloc.appendChild(src);
+      }
       if (r.source === "user") {
         bloc.appendChild(el("div", { class: "ligne" }, [
           el("button", { text: "Modifier", onclick: () => formulaireRecette(c, r) }),
@@ -260,7 +277,8 @@ function formulaireRecette(c, recetteExistante) {
       nom: alIdx[ing.alimentId] ? alIdx[ing.alimentId].nom : ing.alimentId,
       qte: Math.round(ing.qteParPersonne * etat.nbPersonnes * 100) / 100,
       unite: ing.unite,
-      adaptable: !!ing.adaptable
+      adaptable: !!ing.adaptable || !!ing.remplacePar,
+      remplacePar: ing.remplacePar || null
     }));
   }
 
@@ -333,11 +351,24 @@ function formulaireRecette(c, recetteExistante) {
 
       const cbAdapt = el("input", { type: "checkbox" });
       cbAdapt.checked = !!ligne.adaptable;
-      cbAdapt.addEventListener("change", () => ligne.adaptable = cbAdapt.checked);
+      cbAdapt.addEventListener("change", () => { ligne.adaptable = cbAdapt.checked; });
+
+      const selRemplace = el("select");
+      selRemplace.appendChild(el("option", { value: "", text: "le retirer" }));
+      for (const al of aliments) {
+        const o = el("option", { value: al.id, text: al.nom });
+        if (al.id === ligne.remplacePar) o.selected = true;
+        selRemplace.appendChild(o);
+      }
+      selRemplace.addEventListener("change", () => ligne.remplacePar = selRemplace.value || null);
 
       zoneLignes.appendChild(el("div", { class: "rangee-ing" }, [
         el("div", { class: "ligne-ing" }, [sel, inQte, inUnite, btnX]),
-        el("label", { class: "case adaptable-case" }, [cbAdapt, " adaptable (retirable pour un régime, ex. tortillas le soir)"])
+        el("div", { class: "adaptable-case" }, [
+          el("label", { class: "case" }, [cbAdapt, " adaptable pour un régime"]),
+          el("span", { text: " → " }),
+          selRemplace
+        ])
       ]));
     });
   }
@@ -407,7 +438,7 @@ function formulaireRecette(c, recetteExistante) {
         alimentId: l.alimentId,
         qteParPersonne: Math.round((l.qte / n) * 100) / 100,
         unite: l.unite || "g",
-        ...(l.adaptable ? { adaptable: true } : {})
+        ...(l.adaptable && l.remplacePar ? { remplacePar: l.remplacePar } : (l.adaptable ? { adaptable: true } : {}))
       }))
     };
     if (edition) modifierRecette(recette); else ajouterRecette(recette);
@@ -629,9 +660,13 @@ function rendrePlan(c) {
             const quoi = [...a.horsSaison.map(n => n + " (hors saison)"), ...a.importes.map(n => n + " (importé)")];
             bloc.appendChild(el("div", { class: "hors-saison", text: "⚠ " + quoi.join(", ") }));
           }
-          // Variantes par profil (ex. « sans tortillas » pour un régime).
+          // Variantes par profil (ex. « courgette au lieu de pâtes », « sans tortillas »).
           for (const adapt of adaptationsFoyer(recette, getFoyer(), alIdx, t)) {
-            bloc.appendChild(el("div", { class: "info", text: `👤 ${adapt.nom} : sans ${adapt.retires.join(", ")}` }));
+            const parts = [
+              ...adapt.substitutions.map(s => `${s.vers} au lieu de ${s.de}`),
+              ...(adapt.retires.length ? [`sans ${adapt.retires.join(", ")}`] : [])
+            ];
+            bloc.appendChild(el("div", { class: "info", text: `👤 ${adapt.nom} : ${parts.join(" ; ")}` }));
           }
         }
       }

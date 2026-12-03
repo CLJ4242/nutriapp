@@ -34,26 +34,40 @@ function nbProblemes(recette, ingredients, profil, alIdx, typeRepas) {
   return res.violations.length + alimentsExclus(r, profil).length;
 }
 
-// Version adaptée d'une recette pour un profil, au créneau `typeRepas` : on retire
-// les ingrédients « adaptable » qui causent un problème (ex. tortillas le soir).
-// Renvoie { ingredients, retires:[noms], conforme }.
+// Version adaptée d'une recette pour un profil, au créneau `typeRepas`.
+// Pour chaque ingrédient fautif marqué adaptable : on le REMPLACE par son
+// substitut (`remplacePar`) s'il en a un, sinon on le RETIRE.
+// Renvoie { ingredients, retires:[noms], substitutions:[{de,vers}], conforme }.
 export function adapterPourProfil(recette, profil, alIdx, typeRepas) {
   const t = typeRepas || recette.typeRepas;
+  const retires = [], substitutions = [];
   let ingredients = recette.ingredients.slice();
-  const retires = [];
   if (nbProblemes(recette, ingredients, profil, alIdx, t) === 0) {
-    return { ingredients, retires, conforme: true };
+    return { ingredients, retires, substitutions, conforme: true };
   }
-  for (const ing of recette.ingredients.filter(i => i.adaptable)) {
+  for (const ing of recette.ingredients) {
+    if (!ing.adaptable && !ing.remplacePar) continue;
     if (nbProblemes(recette, ingredients, profil, alIdx, t) === 0) break;
-    const sans = ingredients.filter(x => x !== ing);
-    if (nbProblemes(recette, sans, profil, alIdx, t) < nbProblemes(recette, ingredients, profil, alIdx, t)) {
-      ingredients = sans;
+    let candidate, sub = null;
+    if (ing.remplacePar) {
+      sub = { alimentId: ing.remplacePar, qteParPersonne: ing.qteParPersonne, unite: ing.unite };
+      candidate = ingredients.map(x => (x === ing ? sub : x));
+    } else {
+      candidate = ingredients.filter(x => x !== ing);
+    }
+    if (nbProblemes(recette, candidate, profil, alIdx, t) < nbProblemes(recette, ingredients, profil, alIdx, t)) {
+      ingredients = candidate;
       const al = alIdx[ing.alimentId];
-      retires.push(al ? al.nom : ing.alimentId);
+      const nom = al ? al.nom : ing.alimentId;
+      if (sub) {
+        const sal = alIdx[ing.remplacePar];
+        substitutions.push({ de: nom, vers: sal ? sal.nom : ing.remplacePar });
+      } else {
+        retires.push(nom);
+      }
     }
   }
-  return { ingredients, retires, conforme: nbProblemes(recette, ingredients, profil, alIdx, t) === 0 };
+  return { ingredients, retires, substitutions, conforme: nbProblemes(recette, ingredients, profil, alIdx, t) === 0 };
 }
 
 // Recette servable au foyer (au créneau donné) : chaque profil a une version
@@ -65,12 +79,14 @@ function servableAuFoyer(recette, foyer, alIdx, typeRepas) {
   return true;
 }
 
-// Adaptations par profil (pour affichage) : [{nom, retires:[...]}] non vides.
+// Adaptations par profil (pour affichage) : retraits + substitutions non vides.
 export function adaptationsFoyer(recette, foyer, alIdx, typeRepas) {
   const out = [];
   for (const personne of foyer.personnes) {
     const a = adapterPourProfil(recette, personne, alIdx, typeRepas);
-    if (a.retires.length) out.push({ nom: personne.nom, retires: a.retires });
+    if (a.retires.length || a.substitutions.length) {
+      out.push({ nom: personne.nom, retires: a.retires, substitutions: a.substitutions });
+    }
   }
   return out;
 }
@@ -122,12 +138,16 @@ export function validerPlan(options = {}) {
       for (const t of TYPES_REPAS) {
         const repas = repasDuJour[t];
         if (!repas.recette) continue;
-        // Version adaptée au profil (retire les ingrédients adaptables fautifs).
+        // Version adaptée au profil (substitue/retire les ingrédients adaptables).
         const adapt = adapterPourProfil(repas.recette, personne, ctxBase.alimentsById, t);
-        if (adapt.retires.length) {
+        if (adapt.retires.length || adapt.substitutions.length) {
+          const parts = [
+            ...adapt.substitutions.map(s => `${s.vers} au lieu de ${s.de}`),
+            ...(adapt.retires.length ? [`sans ${adapt.retires.join(", ")}`] : [])
+          ];
           messages.push({
             niveau: "info",
-            texte: `[${personne.nom}] ${repas.recette.nom} — version adaptée : sans ${adapt.retires.join(", ")}`
+            texte: `[${personne.nom}] ${repas.recette.nom} — version adaptée : ${parts.join(" ; ")}`
           });
         }
         const repasAdapt = { ...repas, recette: { ...repas.recette, ingredients: adapt.ingredients } };

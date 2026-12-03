@@ -223,5 +223,12 @@
   { "id": "coriandre-fraiche", "nom": "Coriandre fraîche", "categorie": "condiment", "rayon": "fruits-legumes", "tags": [] },
   { "id": "menthe", "nom": "Menthe", "categorie": "condiment", "rayon": "fruits-legumes", "tags": [] },
   { "id": "persil", "nom": "Persil", "categorie": "condiment", "rayon": "fruits-legumes", "tags": [] },
-  { "id": "thym", "nom": "Thym", "categorie": "condiment", "rayon": "fruits-legumes", "tags": [] }
+  { "id": "thym", "nom": "Thym", "categorie": "condiment", "rayon": "fruits-legumes", "tags": [] },
+  { "id": "capres", "nom": "Câpres", "categorie": "condiment", "rayon": "epicerie-salee", "tags": [] },
+  { "id": "tomates-sechees", "nom": "Tomates séchées", "categorie": "legume", "rayon": "epicerie-salee", "tags": [] },
+  { "id": "perche", "nom": "Filets de perche", "categorie": "proteine", "rayon": "boucherie-poissonnerie", "tags": [] },
+  { "id": "harissa", "nom": "Harissa", "categorie": "condiment", "rayon": "epicerie-salee", "tags": [] },
+  { "id": "lotte", "nom": "Lotte (baudroie)", "categorie": "proteine", "rayon": "boucherie-poissonnerie", "tags": [] },
+  { "id": "cerf", "nom": "Viande de cerf", "categorie": "proteine", "rayon": "boucherie-poissonnerie", "tags": [] },
+  { "id": "chorizo", "nom": "Chorizo", "categorie": "proteine", "rayon": "cremerie", "tags": [] }
 ]

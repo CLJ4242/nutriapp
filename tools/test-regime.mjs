@@ -28,12 +28,12 @@ r = stef.valideRepas(
 );
 verifie("Pâtes au dîner + exception = pas de violation", r.violations.length === 0);
 
-// 3) Dîner conforme (cabillaud + légumes)
+// 3) Dîner conforme (poulet + courgettes)
 r = stef.valideRepas(
-  { typeRepas: "diner", recette: recById["din-cabillaud-legumes"], exception: false },
+  { typeRepas: "diner", recette: recById["src-poulet-courgettes"], exception: false },
   profil, { alimentsById, repasDuJour: {} }
 );
-verifie("Dîner cabillaud+légumes = conforme", r.violations.length === 0);
+verifie("Dîner poulet+courgettes = conforme", r.violations.length === 0);
 
 // 4) Collation conforme (protéine + fibre)
 r = stef.valideRepas(
