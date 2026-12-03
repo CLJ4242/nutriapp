@@ -719,6 +719,13 @@ function rendreCourses(c) {
     return;
   }
 
+  const nbCoches = Object.values(courses.coches).filter(Boolean).length;
+  c.appendChild(el("button", {
+    class: "danger", text: "Tout décocher",
+    disabled: nbCoches ? null : "disabled",
+    onclick: () => { setCourses({ coches: {} }); rendreCourses(c); }
+  }));
+
   for (const g of groupes) {
     const bloc = el("div", { class: "carte" });
     bloc.appendChild(el("h3", { text: g.libelle }));
