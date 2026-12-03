@@ -236,3 +236,11 @@ details summary { cursor: pointer; padding: 8px 0; color: var(--violet); font-we
 
 .types { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 4px 0 8px; }
 .types .case { font-size: 0.85rem; }
+
+footer {
+  text-align: center;
+  color: var(--gris);
+  font-size: 0.72rem;
+  padding: 16px 16px calc(env(safe-area-inset-bottom) + 16px);
+  line-height: 1.4;
+}
